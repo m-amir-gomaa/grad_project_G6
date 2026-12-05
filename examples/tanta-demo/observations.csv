@@ -1,0 +1,1272 @@
+source_id,page,method,term,category,fact,kind,course,code,instructor,date,room
+bc2f9f1c07a976e5,1,embedded_text,first,exams,assessment,,رياضيات متقطعة,BS112,,2025-11-12,
+bc2f9f1c07a976e5,1,embedded_text,first,exams,assessment,,اساسيات علوم الحاسب,CS111,,2025-11-09,
+bc2f9f1c07a976e5,1,embedded_text,first,exams,assessment,,مقدمة في نظم المعلومات,IS111,,2025-11-13,
+bc2f9f1c07a976e5,1,embedded_text,first,exams,assessment,,رياضيات (1),MA111,,2025-11-11,
+bc2f9f1c07a976e5,1,embedded_text,first,exams,assessment,,إحصاء وإحتمالات (1),ST121,,2025-11-08,
+bc2f9f1c07a976e5,1,embedded_text,first,exams,assessment,,لغة إنجليزية (1),UNV113,,2025-11-10,
+1987f69fc585af3b,1,embedded_text,first,exams,assessment,,رياضيات (1),BS101,,2025-11-11,
+1987f69fc585af3b,1,embedded_text,first,exams,assessment,,رياضيات متقطعة,BS102,,2025-11-12,
+1987f69fc585af3b,1,embedded_text,first,exams,assessment,,مقدمة في علوم الحاسب,DA111,,2025-11-09,
+1987f69fc585af3b,1,embedded_text,first,exams,assessment,,برمجة (1),DA112,,2025-11-08,
+1987f69fc585af3b,1,embedded_text,first,exams,assessment,,أساسيات نظم المعلومات وتحليل بيانات,DA121,,2025-11-13,
+1987f69fc585af3b,1,embedded_text,first,exams,assessment,,لغة إنجليزية (1),ENGL113,,2025-11-10,
+a6ed5d52f45cee20,1,embedded_text,first,exams,assessment,,بحوث العمليات,BS117,,2025-11-09,
+a6ed5d52f45cee20,1,embedded_text,first,exams,assessment,,برمجة شيئية,CS213,,2025-11-10,
+a6ed5d52f45cee20,1,embedded_text,first,exams,assessment,,هياكل البيانات,CS214,,2025-11-12,
+a6ed5d52f45cee20,1,embedded_text,first,exams,assessment,,تصميم منطقي,IT212,,2025-11-08,
+a6ed5d52f45cee20,1,embedded_text,first,exams,assessment,,رياضيات (3),MA214,,2025-11-13,
+a6ed5d52f45cee20,1,embedded_text,first,exams,assessment,,مقدمة في هندسة البرمجيات,SE211,,2025-11-11,
+f53c128ef9b183fc,1,embedded_text,first,exams,assessment,,احصاء واحتمالات,BS201,,2025-11-09,
+f53c128ef9b183fc,1,embedded_text,first,exams,assessment,,الذكاء الاصطناعى,DA212,,2025-11-13,
+f53c128ef9b183fc,1,embedded_text,first,exams,assessment,,هياكل البيانات والخورزميات,DA214,,2025-11-12,
+f53c128ef9b183fc,1,embedded_text,first,exams,assessment,,تسويق ومبيعات,DA231,,2025-11-11,
+f53c128ef9b183fc,1,embedded_text,first,exams,assessment,,كتابه التقارير الفنيه,UNV202,,2025-11-10,
+f53c128ef9b183fc,1,embedded_text,first,exams,assessment,,تصميم دوائر منطقية,UNV401,,2025-11-08,
+ae3685d20f00e783,1,embedded_text,first,exams,assessment,,امن الحاسب,CS311,,2025-11-11,
+ae3685d20f00e783,1,embedded_text,first,exams,assessment,,الذكاء الإصطناعي,CS313,,2025-11-09,
+ae3685d20f00e783,1,embedded_text,first,exams,assessment,,تفاعل الانسان مع الحاسب,CS331,,2025-11-10,
+ae3685d20f00e783,1,embedded_text,first,exams,assessment,,الرسم بالحاسب,IT311,,2025-11-13,
+ae3685d20f00e783,1,embedded_text,first,exams,assessment,,تنظيم وبنيه الحاسبات,IT312,,2025-11-12,
+ae3685d20f00e783,1,embedded_text,first,exams,assessment,,تحليل وتصميم نظم المعلومات,SE332,,2025-11-08,
+d69959faaccdcd22,1,embedded_text,first,exams,assessment,,تحليل وتصميم نظم المعلومات,CS311,,2025-11-08,
+d69959faaccdcd22,1,embedded_text,first,exams,assessment,,معالجه وتحليل البيانات,CS321,,2025-11-12,
+d69959faaccdcd22,1,embedded_text,first,exams,assessment,,تعلم الالة,CS462,,2025-11-10,
+d69959faaccdcd22,1,embedded_text,first,exams,assessment,,اداره ومعالجه الملفات,IS313,,2025-11-11,
+a499ca9c4d8a8935,1,embedded_text,first,exams,assessment,,التعرف على الانماط,IT311,,2025-11-10,
+a499ca9c4d8a8935,1,embedded_text,first,exams,assessment,,إشارات ونظم,IT314,,2025-11-08,
+a499ca9c4d8a8935,1,embedded_text,first,exams,assessment,,نظم تشغيل الشبكات,IT341,,2025-11-12,
+a499ca9c4d8a8935,1,embedded_text,first,exams,assessment,,الذكاء الاصطناعى,IT352,,2025-11-09,
+a499ca9c4d8a8935,1,embedded_text,first,exams,assessment,,الرسم بالحاسب,IT361,,2025-11-13,
+a499ca9c4d8a8935,1,embedded_text,first,exams,assessment,,المعالجات الدقيقة,IT361,,2025-11-11,
+7e7462ec74f6b58e,2,embedded_text,first,exams,assessment,,رياضيات (1),BS101,,2025-11-11,
+7e7462ec74f6b58e,2,embedded_text,first,exams,assessment,,رياضيات متقطعة,BS102,,2025-11-12,
+7e7462ec74f6b58e,1,embedded_text,first,exams,assessment,,رياضيات متقطعة,BS112,,2025-11-12,
+7e7462ec74f6b58e,3,embedded_text,first,exams,assessment,,بحوث العمليات,BS117,,2025-11-09,
+7e7462ec74f6b58e,4,embedded_text,first,exams,assessment,,احصاء واحتمالات,BS201,,2025-11-09,
+7e7462ec74f6b58e,1,embedded_text,first,exams,assessment,,اساسيات علوم الحاسب,CS111,,2025-11-09,
+7e7462ec74f6b58e,3,embedded_text,first,exams,assessment,,برمجة شيئية,CS213,,2025-11-10,
+7e7462ec74f6b58e,3,embedded_text,first,exams,assessment,,هياكل البيانات,CS214,,2025-11-12,
+7e7462ec74f6b58e,5,embedded_text,first,exams,assessment,,امن الحاسب,CS311,,2025-11-11,
+7e7462ec74f6b58e,7,embedded_text,first,exams,assessment,,تحليل وتصميم نظم المعلومات,CS311,,2025-11-08,
+7e7462ec74f6b58e,5,embedded_text,first,exams,assessment,,الذكاء الإصطناعي,CS313,,2025-11-09,
+7e7462ec74f6b58e,7,embedded_text,first,exams,assessment,,معالجه وتحليل البيانات,CS321,,2025-11-12,
+7e7462ec74f6b58e,5,embedded_text,first,exams,assessment,,تفاعل الانسان مع الحاسب,CS331,,2025-11-10,
+7e7462ec74f6b58e,7,embedded_text,first,exams,assessment,,تعلم الالة,CS462,,2025-11-10,
+7e7462ec74f6b58e,2,embedded_text,first,exams,assessment,,مقدمة في علوم الحاسب,DA111,,2025-11-09,
+7e7462ec74f6b58e,2,embedded_text,first,exams,assessment,,برمجة (1),DA112,,2025-11-08,
+7e7462ec74f6b58e,2,embedded_text,first,exams,assessment,,أساسيات نظم المعلومات وتحليل بيانات,DA121,,2025-11-13,
+7e7462ec74f6b58e,4,embedded_text,first,exams,assessment,,الذكاء الاصطناعى,DA212,,2025-11-13,
+7e7462ec74f6b58e,4,embedded_text,first,exams,assessment,,هياكل البيانات والخورزميات,DA214,,2025-11-12,
+7e7462ec74f6b58e,4,embedded_text,first,exams,assessment,,تسويق ومبيعات,DA231,,2025-11-11,
+7e7462ec74f6b58e,2,embedded_text,first,exams,assessment,,لغة إنجليزية (1),ENGL113,,2025-11-10,
+7e7462ec74f6b58e,1,embedded_text,first,exams,assessment,,مقدمة في نظم المعلومات,IS111,,2025-11-13,
+7e7462ec74f6b58e,7,embedded_text,first,exams,assessment,,اداره ومعالجه الملفات,IS313,,2025-11-11,
+7e7462ec74f6b58e,3,embedded_text,first,exams,assessment,,تصميم منطقي,IT212,,2025-11-08,
+7e7462ec74f6b58e,6,embedded_text,first,exams,assessment,,التعرف على الانماط,IT311,,2025-11-10,
+7e7462ec74f6b58e,5,embedded_text,first,exams,assessment,,الرسم بالحاسب,IT311,,2025-11-13,
+7e7462ec74f6b58e,5,embedded_text,first,exams,assessment,,تنظيم وبنيه الحاسبات,IT312,,2025-11-12,
+7e7462ec74f6b58e,6,embedded_text,first,exams,assessment,,إشارات ونظم,IT314,,2025-11-08,
+7e7462ec74f6b58e,6,embedded_text,first,exams,assessment,,نظم تشغيل الشبكات,IT341,,2025-11-12,
+7e7462ec74f6b58e,6,embedded_text,first,exams,assessment,,الذكاء الاصطناعى,IT352,,2025-11-09,
+7e7462ec74f6b58e,6,embedded_text,first,exams,assessment,,الرسم بالحاسب,IT361,,2025-11-13,
+7e7462ec74f6b58e,6,embedded_text,first,exams,assessment,,المعالجات الدقيقة,IT361,,2025-11-11,
+7e7462ec74f6b58e,1,embedded_text,first,exams,assessment,,رياضيات (1),MA111,,2025-11-11,
+7e7462ec74f6b58e,3,embedded_text,first,exams,assessment,,رياضيات (3),MA214,,2025-11-13,
+7e7462ec74f6b58e,3,embedded_text,first,exams,assessment,,مقدمة في هندسة البرمجيات,SE211,,2025-11-11,
+7e7462ec74f6b58e,5,embedded_text,first,exams,assessment,,تحليل وتصميم نظم المعلومات,SE332,,2025-11-08,
+7e7462ec74f6b58e,1,embedded_text,first,exams,assessment,,إحصاء وإحتمالات (1),ST121,,2025-11-08,
+7e7462ec74f6b58e,1,embedded_text,first,exams,assessment,,لغة إنجليزية (1),UNV113,,2025-11-10,
+7e7462ec74f6b58e,4,embedded_text,first,exams,assessment,,كتابه التقارير الفنيه,UNV202,,2025-11-10,
+7e7462ec74f6b58e,4,embedded_text,first,exams,assessment,,تصميم دوائر منطقية,UNV401,,2025-11-08,
+e30a678ad31c7b9d,1,embedded_text,first,exams,assessment,,اساسيات علوم الحاسب,IS111,,2025-11-13,
+e30a678ad31c7b9d,1,embedded_text,first,exams,assessment,,رياضيات (1),MA111,,2025-11-11,
+e30a678ad31c7b9d,1,embedded_text,first,exams,assessment,,تراكيب محددة,MA112,,2025-11-12,
+e30a678ad31c7b9d,1,embedded_text,first,exams,assessment,,إحصاء وإحتمالات (1),ST121,,2025-11-08,
+e30a678ad31c7b9d,1,embedded_text,first,exams,assessment,,لغة إنجليزية (1),UNV113,,2025-11-10,
+35b1cd47ff74673e,1,embedded_text,first,exams,assessment,,برمجة شيئية,CS213,,2025-11-10,
+35b1cd47ff74673e,1,embedded_text,first,exams,assessment,,هياكل البيانات,CS214,,2025-11-12,
+35b1cd47ff74673e,1,embedded_text,first,exams,assessment,,اخالق مهنية,HU119,,2025-11-09,
+35b1cd47ff74673e,1,embedded_text,first,exams,assessment,,تصميم منطقي,IT212,,2025-11-08,
+35b1cd47ff74673e,1,embedded_text,first,exams,assessment,,رياضيات (3),MA214,,2025-11-13,
+35b1cd47ff74673e,1,embedded_text,first,exams,assessment,,مقدمة في هندسة البرمجيات,SE211,,2025-11-11,
+c791bb7a7f6a706a,1,embedded_text,first,exams,assessment,,الذكاء الإصطناعي,CS313,,2025-11-09,
+c791bb7a7f6a706a,1,embedded_text,first,exams,assessment,,هياكل بيانات متقدم,CS316,,2025-11-11,
+c791bb7a7f6a706a,1,embedded_text,first,exams,assessment,,موضوعات مختارة فى علوم الحاسب,CS495,,2025-11-10,
+c791bb7a7f6a706a,1,embedded_text,first,exams,assessment,,تنظيم وبنيه الحاسبات,IT312,,2025-11-12,
+41fae8f7631df689,1,embedded_text,first,exams,assessment,,تحليل وتصميم نظم المعلومات,CS311,,2025-11-08,
+41fae8f7631df689,1,embedded_text,first,exams,assessment,,اداره ومعالجه الملفات,IS313,,2025-11-11,
+41fae8f7631df689,1,embedded_text,first,exams,assessment,,موضوعات مختارة فى نظم المعلومات,IS495,,2025-11-10,
+fd64c8ebb3eda765,1,embedded_text,first,exams,assessment,,بنية الحاسبات,IT313,,2025-11-12,
+fd64c8ebb3eda765,1,embedded_text,first,exams,assessment,,إشارات ونظم,IT314,,2025-11-08,
+fd64c8ebb3eda765,1,embedded_text,first,exams,assessment,,تراسل بيانات,IT331,,2025-11-11,
+fd64c8ebb3eda765,1,embedded_text,first,exams,assessment,,الذكاء الاصطناعى,IT352,,2025-11-09,
+fd64c8ebb3eda765,1,embedded_text,first,exams,assessment,,موضوعات مختارة فى تكنولوجيا المعلومات,IT495,,2025-11-10,
+a1036371481a6585,1,embedded_text,first,exams,assessment,,مفاهيم لغات الحاسب,CS322,,2025-11-12,
+a1036371481a6585,1,embedded_text,first,exams,assessment,,الحوسبه عالية اآلداء,CS371,,2025-11-08,
+a1036371481a6585,1,embedded_text,first,exams,assessment,,تحليل البيانات الكبيره,CS434,,2025-11-10,
+a1036371481a6585,1,embedded_text,first,exams,assessment,,أمن البرمجيات,CS454,,2025-11-09,
+a1036371481a6585,1,embedded_text,first,exams,assessment,,معالجة اللغات الطبيعية,CS463,,2025-11-11,
+5afe191b753e8624,1,embedded_text,first,exams,assessment,,معالجة وتحليل البيانات,CS321,,2025-11-12,
+5afe191b753e8624,1,embedded_text,first,exams,assessment,,تعلم الاله,CS462,,2025-11-10,
+5afe191b753e8624,1,embedded_text,first,exams,assessment,,إداره مشاريع نظم المعلومات,IS447,,2025-11-11,
+aa189aa487e50597,1,embedded_text,first,exams,assessment,,تحليل البيانات الكبيره,CS434,,2025-11-10,
+aa189aa487e50597,1,embedded_text,first,exams,assessment,,المتحكمات الدقيقه,IT314,,2025-11-11,
+aa189aa487e50597,1,embedded_text,first,exams,assessment,,تأمين شبكات الحاسبات,IT423,,2025-11-09,
+aa189aa487e50597,1,embedded_text,first,exams,assessment,,شبكات الحوسبة السحابية,IT425,,2025-11-12,
+aa189aa487e50597,1,embedded_text,first,exams,assessment,,الواقع الافتراضي,IT446,,2025-11-08,
+ae1659db6d9586bc,2,embedded_text,first,exams,assessment,,برمجة شيئية,CS213,,2025-11-10,
+ae1659db6d9586bc,2,embedded_text,first,exams,assessment,,هياكل البيانات,CS214,,2025-11-12,
+ae1659db6d9586bc,5,embedded_text,first,exams,assessment,,تحليل وتصميم نظم المعلومات,CS311,,2025-11-08,
+ae1659db6d9586bc,3,embedded_text,first,exams,assessment,,الذكاء الإصطناعي,CS313,,2025-11-09,
+ae1659db6d9586bc,3,embedded_text,first,exams,assessment,,هياكل بيانات متقدم,CS316,,2025-11-11,
+ae1659db6d9586bc,8,embedded_text,first,exams,assessment,,معالجة وتحليل البيانات,CS321,,2025-11-12,
+ae1659db6d9586bc,6,embedded_text,first,exams,assessment,,مفاهيم لغات الحاسب,CS322,,2025-11-12,
+ae1659db6d9586bc,6,embedded_text,first,exams,assessment,,الحوسبه عالية اآلداء,CS371,,2025-11-08,
+ae1659db6d9586bc,6,embedded_text,first,exams,assessment,,تحليل البيانات الكبيره,CS434,,2025-11-10,
+ae1659db6d9586bc,7,embedded_text,first,exams,assessment,,تحليل البيانات الكبيره,CS434,,2025-11-10,
+ae1659db6d9586bc,6,embedded_text,first,exams,assessment,,أمن البرمجيات,CS454,,2025-11-09,
+ae1659db6d9586bc,8,embedded_text,first,exams,assessment,,تعلم الاله,CS462,,2025-11-10,
+ae1659db6d9586bc,6,embedded_text,first,exams,assessment,,معالجة اللغات الطبيعية,CS463,,2025-11-11,
+ae1659db6d9586bc,3,embedded_text,first,exams,assessment,,موضوعات مختارة فى علوم الحاسب,CS495,,2025-11-10,
+ae1659db6d9586bc,2,embedded_text,first,exams,assessment,,اخالق مهنية,HU119,,2025-11-09,
+ae1659db6d9586bc,1,embedded_text,first,exams,assessment,,اساسيات علوم الحاسب,IS111,,2025-11-13,
+ae1659db6d9586bc,5,embedded_text,first,exams,assessment,,اداره ومعالجه الملفات,IS313,,2025-11-11,
+ae1659db6d9586bc,8,embedded_text,first,exams,assessment,,إداره مشاريع نظم المعلومات,IS447,,2025-11-11,
+ae1659db6d9586bc,5,embedded_text,first,exams,assessment,,موضوعات مختارة فى نظم المعلومات,IS495,,2025-11-10,
+ae1659db6d9586bc,2,embedded_text,first,exams,assessment,,تصميم منطقي,IT212,,2025-11-08,
+ae1659db6d9586bc,3,embedded_text,first,exams,assessment,,تنظيم وبنيه الحاسبات,IT312,,2025-11-12,
+ae1659db6d9586bc,4,embedded_text,first,exams,assessment,,بنية الحاسبات,IT313,,2025-11-12,
+ae1659db6d9586bc,4,embedded_text,first,exams,assessment,,إشارات ونظم,IT314,,2025-11-08,
+ae1659db6d9586bc,7,embedded_text,first,exams,assessment,,المتحكمات الدقيقه,IT314,,2025-11-11,
+ae1659db6d9586bc,4,embedded_text,first,exams,assessment,,تراسل بيانات,IT331,,2025-11-11,
+ae1659db6d9586bc,4,embedded_text,first,exams,assessment,,الذكاء الاصطناعى,IT352,,2025-11-09,
+ae1659db6d9586bc,7,embedded_text,first,exams,assessment,,تأمين شبكات الحاسبات,IT423,,2025-11-09,
+ae1659db6d9586bc,7,embedded_text,first,exams,assessment,,شبكات الحوسبة السحابية,IT425,,2025-11-12,
+ae1659db6d9586bc,7,embedded_text,first,exams,assessment,,الواقع الافتراضي,IT446,,2025-11-08,
+ae1659db6d9586bc,4,embedded_text,first,exams,assessment,,موضوعات مختارة فى تكنولوجيا المعلومات,IT495,,2025-11-10,
+ae1659db6d9586bc,1,embedded_text,first,exams,assessment,,رياضيات (1),MA111,,2025-11-11,
+ae1659db6d9586bc,1,embedded_text,first,exams,assessment,,تراكيب محددة,MA112,,2025-11-12,
+ae1659db6d9586bc,2,embedded_text,first,exams,assessment,,رياضيات (3),MA214,,2025-11-13,
+ae1659db6d9586bc,2,embedded_text,first,exams,assessment,,مقدمة في هندسة البرمجيات,SE211,,2025-11-11,
+ae1659db6d9586bc,1,embedded_text,first,exams,assessment,,إحصاء وإحتمالات (1),ST121,,2025-11-08,
+ae1659db6d9586bc,1,embedded_text,first,exams,assessment,,لغة إنجليزية (1),UNV113,,2025-11-10,
+0bc9d674975f0f08,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-29,
+0bc9d674975f0f08,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-30,
+0bc9d674975f0f08,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-03,
+0bc9d674975f0f08,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-12,
+0bc9d674975f0f08,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-13,
+0bc9d674975f0f08,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-17,
+2b8df9cef864774b,1,ocr_candidate,first,exams,published_code,,,BSI111,,,
+2b8df9cef864774b,1,ocr_candidate,first,exams,published_code,,,UNV112,,,
+2b8df9cef864774b,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-29,
+2b8df9cef864774b,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-30,
+2b8df9cef864774b,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-03,
+2b8df9cef864774b,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-10,
+2b8df9cef864774b,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-12,
+2b8df9cef864774b,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-13,
+2b8df9cef864774b,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-17,
+b692172a7d38d0fa,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-29,
+b692172a7d38d0fa,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-31,
+b692172a7d38d0fa,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-03,
+b692172a7d38d0fa,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-12,
+b692172a7d38d0fa,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-13,
+b692172a7d38d0fa,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-17,
+b692172a7d38d0fa,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-22,
+8fdc9a3e068bea1b,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-28,
+8fdc9a3e068bea1b,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-31,
+8fdc9a3e068bea1b,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-04,
+8fdc9a3e068bea1b,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-11,
+8fdc9a3e068bea1b,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-14,
+8fdc9a3e068bea1b,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-21,
+5c44ea50f3c8ddd8,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-31,
+5c44ea50f3c8ddd8,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-04,
+5c44ea50f3c8ddd8,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-11,
+5c44ea50f3c8ddd8,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-14,
+5c44ea50f3c8ddd8,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-21,
+1906325cafd75733,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-31,
+1906325cafd75733,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-04,
+1906325cafd75733,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-11,
+1906325cafd75733,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-14,
+1906325cafd75733,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-21,
+1906325cafd75733,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-22,
+c8374467ecaad884,1,ocr_candidate,first,exams,published_code,,,IT3113,,,
+c8374467ecaad884,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-30,
+c8374467ecaad884,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-03,
+fbe592d8de0b6621,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-30,
+fbe592d8de0b6621,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-03,
+fbe592d8de0b6621,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-10,
+fbe592d8de0b6621,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-12,
+fbe592d8de0b6621,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-13,
+228946560eb55668,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-30,
+228946560eb55668,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-03,
+228946560eb55668,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-13,
+228946560eb55668,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-17,
+ecf2180605ff9818,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-29,
+ecf2180605ff9818,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-30,
+ecf2180605ff9818,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-03,
+ecf2180605ff9818,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-10,
+ecf2180605ff9818,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-12,
+20e2f622ca618560,1,ocr_candidate,first,exams,published_code,,,CS3133,,,
+20e2f622ca618560,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-31,
+20e2f622ca618560,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-03,
+20e2f622ca618560,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-10,
+20e2f622ca618560,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-13,
+20e2f622ca618560,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-17,
+20e2f622ca618560,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-21,
+6dc596ec2a609765,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-29,
+6dc596ec2a609765,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-30,
+6dc596ec2a609765,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-31,
+6dc596ec2a609765,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-10,
+6dc596ec2a609765,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-12,
+6dc596ec2a609765,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-17,
+6dc596ec2a609765,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-22,
+d28b90a93d43ebd7,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-28,
+d28b90a93d43ebd7,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-04,
+d28b90a93d43ebd7,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-11,
+d28b90a93d43ebd7,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-14,
+d28b90a93d43ebd7,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-21,
+a978321304b791b9,1,ocr_candidate,first,exams,published_code,,,CS462,,,
+a978321304b791b9,1,ocr_candidate,first,exams,assessment_date,,,,,2025-12-28,
+a978321304b791b9,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-04,
+a978321304b791b9,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-11,
+a978321304b791b9,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-14,
+a978321304b791b9,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-21,
+ac9a2ed115e9819b,1,ocr_candidate,first,exams,published_code,,,CS4343,,,
+ac9a2ed115e9819b,1,ocr_candidate,first,exams,published_code,,,IT3143,,,
+ac9a2ed115e9819b,1,ocr_candidate,first,exams,assessment_date,,,,,2026-01-14,
+34fb3081d411962f,2,embedded_text,second,exams,assessment,,رياضيات (2),BS103,,2026-03-28,
+34fb3081d411962f,2,embedded_text,second,exams,assessment,,الكترونيات,BS104,,2026-03-30,
+34fb3081d411962f,4,embedded_text,second,exams,assessment,,طرق الأمثلية,BS202,,2026-03-29,
+34fb3081d411962f,1,embedded_text,second,exams,assessment,,برمجة هيكلية,CS112,,2026-04-01,
+34fb3081d411962f,3,embedded_text,second,exams,assessment,,تحليل وتصميم الخوارزميات,CS221,,2026-03-31,
+34fb3081d411962f,6,embedded_text,second,exams,assessment,,تعلم اآللة,CS314,,2026-03-28,
+34fb3081d411962f,6,embedded_text,second,exams,assessment,,تحليل البيانات الكبيرة,CS315,,2026-04-01,
+34fb3081d411962f,6,embedded_text,second,exams,assessment,,نظم التشغيل متقدم,CS316,,2026-03-29,
+34fb3081d411962f,3,embedded_text,second,exams,assessment,,نظم التشغيل,CS341,,2026-04-01,
+34fb3081d411962f,8,embedded_text,second,exams,assessment,,المترجمات,CS423,,2026-03-30,
+34fb3081d411962f,6,embedded_text,second,exams,assessment,,نظرية الحاسبات,CS432,,2026-03-30,
+34fb3081d411962f,8,embedded_text,second,exams,assessment,,تفاعل الإنسان مع الحاسب,CS455,,2026-03-29,
+34fb3081d411962f,8,embedded_text,second,exams,assessment,,اكتشاف المعرفة,CS466,,2026-04-01,
+34fb3081d411962f,8,embedded_text,second,exams,assessment,,موضوعات مختارة في الذكاء الإصطناعي,CS467,,2026-03-31,
+34fb3081d411962f,8,embedded_text,second,exams,assessment,,الحوسبة السحابية,CS472,,2026-03-28,
+34fb3081d411962f,2,embedded_text,second,exams,assessment,,مقدمة في علوم البيانات,DA122,,2026-04-02,
+34fb3081d411962f,2,embedded_text,second,exams,assessment,,برمجة2,DA211,,2026-04-01,
+34fb3081d411962f,4,embedded_text,second,exams,assessment,,مقدمة في أمن الحاسبات,DA213,,2026-03-31,
+34fb3081d411962f,4,embedded_text,second,exams,assessment,,نظم التشغيل,DA215,,2026-04-01,
+34fb3081d411962f,4,embedded_text,second,exams,assessment,,هندسة البرمجيات,DA216,,2026-04-02,
+34fb3081d411962f,4,embedded_text,second,exams,assessment,,نظم قواعد البيانات,DA222,,2026-03-28,
+34fb3081d411962f,4,embedded_text,second,exams,assessment,,تحليل النظم,DA223,,2026-03-30,
+34fb3081d411962f,1,embedded_text,second,exams,assessment,,مهارات اتصال,HU114,,2026-03-31,
+34fb3081d411962f,1,embedded_text,second,exams,assessment,,كتابة التقارير الفنية,HU118,,2026-03-29,
+34fb3081d411962f,3,embedded_text,second,exams,assessment,,مقدمة في نظم قواعد البيانات,IS211,,2026-03-28,
+34fb3081d411962f,3,embedded_text,second,exams,assessment,,طرق الأمثلية,IS212,,2026-03-29,
+34fb3081d411962f,5,embedded_text,second,exams,assessment,,مستودع البيانات,IS315,,2026-03-28,
+34fb3081d411962f,5,embedded_text,second,exams,assessment,,تطوير نظم المعلومات المستندة إلى الويب,IS317,,2026-04-01,
+34fb3081d411962f,10,embedded_text,second,exams,assessment,,موضوعات مختارة في قواعد البيانات,IS317,,2026-03-28,
+34fb3081d411962f,5,embedded_text,second,exams,assessment,,نظرية المعلومات وضغط البيانات,IS318,,2026-04-02,
+34fb3081d411962f,5,embedded_text,second,exams,assessment,,موضوعات مختاره فى هندسه البيانات,IS321,,2026-03-30,
+34fb3081d411962f,5,embedded_text,second,exams,assessment,,استرجاع المعلومات,IS322,,2026-03-29,
+34fb3081d411962f,5,embedded_text,second,exams,assessment,,امن واداره مخاطر نظم المعلومات,IS342,,2026-03-31,
+34fb3081d411962f,10,embedded_text,second,exams,assessment,,اداره ونمذجه البيانات الكبيره,IS414,,2026-03-30,
+34fb3081d411962f,10,embedded_text,second,exams,assessment,,موضوعات مختاره فى هندسه البيانات,IS424,,2026-03-31,
+34fb3081d411962f,10,embedded_text,second,exams,assessment,,هيكليات خدمه التوجه,IS434,,2026-03-29,
+34fb3081d411962f,10,embedded_text,second,exams,assessment,,أمن و ادارة مخاطر نظم المعلومات,IS444,,2026-04-01,
+34fb3081d411962f,1,embedded_text,second,exams,assessment,,الكترونيات,IT111,,2026-03-30,
+34fb3081d411962f,1,embedded_text,second,exams,assessment,,أساسيات تكنولوجيا المعلومات,IT113,,2026-04-02,
+34fb3081d411962f,3,embedded_text,second,exams,assessment,,تكنولوجيا شبكات الحاسب,IT221,,2026-03-30,
+34fb3081d411962f,7,embedded_text,second,exams,assessment,,معالجة الصور,IT316,,2026-03-28,
+34fb3081d411962f,7,embedded_text,second,exams,assessment,,شبكات الحاسب متقدم,IT317,,2026-03-30,
+34fb3081d411962f,7,embedded_text,second,exams,assessment,,بنية الحاسبات,IT318,,2026-04-01,
+34fb3081d411962f,9,embedded_text,second,exams,assessment,,معالجة الإشارات الرقمية,IT342,,2026-03-31,
+34fb3081d411962f,9,embedded_text,second,exams,assessment,,الإنسان اآللي,IT416,,2026-04-01,
+34fb3081d411962f,9,embedded_text,second,exams,assessment,,تكنولوجيا الإتصالات,IT432,,2026-03-30,
+34fb3081d411962f,9,embedded_text,second,exams,assessment,,الأمن السيبراني,IT433,,2026-03-28,
+34fb3081d411962f,9,embedded_text,second,exams,assessment,,التنقيب في الوسائط المتعددة,IT444,,2026-03-29,
+34fb3081d411962f,1,embedded_text,second,exams,assessment,,رياضيات (2),MA113,,2026-03-28,
+34fb3081d411962f,7,embedded_text,second,exams,assessment,,هندسة البرمجيات متقدم,SE315,,2026-03-31,
+34fb3081d411962f,6,embedded_text,second,exams,assessment,,هندسة البرمجيات متقدم,SE317,,2026-03-31,
+34fb3081d411962f,2,embedded_text,second,exams,assessment,,مهارات اتصال,UNV104,,2026-03-31,
+34fb3081d411962f,2,embedded_text,second,exams,assessment,,اخالقيات المهنة,UNV106,,2026-03-29,
+34fb3081d411962f,3,embedded_text,second,exams,assessment,,اخالقيات المهنة,UNV106,,2026-04-02,
+34fb3081d411962f,1,embedded_text,second,exams,assessment,,تسويق ومبيعات,UNV120,,2026-04-04,
+b4944e756b43920c,1,embedded_text,second,exams,assessment,,برمجة هيكلية,CS112,,2026-04-01,
+b4944e756b43920c,1,embedded_text,second,exams,assessment,,مهارات اتصال,HU114,,2026-03-31,
+b4944e756b43920c,1,embedded_text,second,exams,assessment,,كتابة التقارير الفنية,HU118,,2026-03-29,
+b4944e756b43920c,1,embedded_text,second,exams,assessment,,الكترونيات,IT111,,2026-03-30,
+b4944e756b43920c,1,embedded_text,second,exams,assessment,,أساسيات تكنولوجيا المعلومات,IT113,,2026-04-02,
+b4944e756b43920c,1,embedded_text,second,exams,assessment,,رياضيات (2),MA113,,2026-03-28,
+b4944e756b43920c,1,embedded_text,second,exams,assessment,,تسويق ومبيعات,UNV120,,2026-04-04,
+5e7815228d081eee,1,embedded_text,second,exams,assessment,,رياضيات (2),BS103,,2026-03-28,
+5e7815228d081eee,1,embedded_text,second,exams,assessment,,الكترونيات,BS104,,2026-03-30,
+5e7815228d081eee,1,embedded_text,second,exams,assessment,,مقدمة في علوم البيانات,DA122,,2026-04-02,
+5e7815228d081eee,1,embedded_text,second,exams,assessment,,برمجة2,DA211,,2026-04-01,
+5e7815228d081eee,1,embedded_text,second,exams,assessment,,مهارات اتصال,UNV104,,2026-03-31,
+5e7815228d081eee,1,embedded_text,second,exams,assessment,,اخالقيات المهنة,UNV106,,2026-03-29,
+fb485b89c970c8f7,1,embedded_text,second,exams,assessment,,تحليل وتصميم الخوارزميات,CS221,,2026-03-31,
+fb485b89c970c8f7,1,embedded_text,second,exams,assessment,,نظم التشغيل,CS341,,2026-04-01,
+fb485b89c970c8f7,1,embedded_text,second,exams,assessment,,مقدمة في نظم قواعد البيانات,IS211,,2026-03-28,
+fb485b89c970c8f7,1,embedded_text,second,exams,assessment,,طرق الأمثلية,IS212,,2026-03-29,
+fb485b89c970c8f7,1,embedded_text,second,exams,assessment,,تكنولوجيا شبكات الحاسب,IT221,,2026-03-30,
+fb485b89c970c8f7,1,embedded_text,second,exams,assessment,,اخالقيات المهنة,UNV106,,2026-04-02,
+5a3dd3d6521526e1,1,embedded_text,second,exams,assessment,,طرق الأمثلية,BS202,,2026-03-29,
+5a3dd3d6521526e1,1,embedded_text,second,exams,assessment,,مقدمة في أمن الحاسبات,DA213,,2026-03-31,
+5a3dd3d6521526e1,1,embedded_text,second,exams,assessment,,نظم التشغيل,DA215,,2026-04-01,
+5a3dd3d6521526e1,1,embedded_text,second,exams,assessment,,هندسة البرمجيات,DA216,,2026-04-02,
+5a3dd3d6521526e1,1,embedded_text,second,exams,assessment,,نظم قواعد البيانات,DA222,,2026-03-28,
+5a3dd3d6521526e1,1,embedded_text,second,exams,assessment,,تحليل النظم,DA223,,2026-03-30,
+3a8ccd93b721d4a0,1,embedded_text,second,exams,assessment,,تعلم اآللة,CS314,,2026-03-28,
+3a8ccd93b721d4a0,1,embedded_text,second,exams,assessment,,تحليل البيانات الكبيرة,CS315,,2026-04-01,
+3a8ccd93b721d4a0,1,embedded_text,second,exams,assessment,,نظم التشغيل متقدم,CS316,,2026-03-29,
+3a8ccd93b721d4a0,1,embedded_text,second,exams,assessment,,نظرية الحاسبات,CS432,,2026-03-30,
+3a8ccd93b721d4a0,1,embedded_text,second,exams,assessment,,هندسة البرمجيات متقدم,SE317,,2026-03-31,
+541ed2757c6a3211,1,embedded_text,second,exams,assessment,,مستودع البيانات,IS315,,2026-03-28,
+541ed2757c6a3211,1,embedded_text,second,exams,assessment,,تطوير نظم المعلومات المستندة إلى الويب,IS317,,2026-04-01,
+541ed2757c6a3211,1,embedded_text,second,exams,assessment,,نظرية المعلومات وضغط البيانات,IS318,,2026-04-02,
+541ed2757c6a3211,1,embedded_text,second,exams,assessment,,موضوعات مختاره فى هندسه البيانات,IS321,,2026-03-30,
+541ed2757c6a3211,1,embedded_text,second,exams,assessment,,استرجاع المعلومات,IS322,,2026-03-29,
+541ed2757c6a3211,1,embedded_text,second,exams,assessment,,امن واداره مخاطر نظم المعلومات,IS342,,2026-03-31,
+394f155db7845551,1,embedded_text,second,exams,assessment,,معالجة الصور,IT316,,2026-03-28,
+394f155db7845551,1,embedded_text,second,exams,assessment,,شبكات الحاسب متقدم,IT317,,2026-03-30,
+394f155db7845551,1,embedded_text,second,exams,assessment,,بنية الحاسبات,IT318,,2026-04-01,
+394f155db7845551,1,embedded_text,second,exams,assessment,,هندسة البرمجيات متقدم,SE315,,2026-03-31,
+d032516335e5ee71,1,embedded_text,second,exams,assessment,,المترجمات,CS423,,2026-03-30,
+d032516335e5ee71,1,embedded_text,second,exams,assessment,,تفاعل الإنسان مع الحاسب,CS455,,2026-03-29,
+d032516335e5ee71,1,embedded_text,second,exams,assessment,,اكتشاف المعرفة,CS466,,2026-04-01,
+d032516335e5ee71,1,embedded_text,second,exams,assessment,,موضوعات مختارة في الذكاء الإصطناعي,CS467,,2026-03-31,
+d032516335e5ee71,1,embedded_text,second,exams,assessment,,الحوسبة السحابية,CS472,,2026-03-28,
+7605c0f38223c8cb,1,embedded_text,second,exams,assessment,,موضوعات مختارة في قواعد البيانات,IS317,,2026-03-28,
+7605c0f38223c8cb,1,embedded_text,second,exams,assessment,,اداره ونمذجه البيانات الكبيره,IS414,,2026-03-30,
+7605c0f38223c8cb,1,embedded_text,second,exams,assessment,,موضوعات مختاره فى هندسه البيانات,IS424,,2026-03-31,
+7605c0f38223c8cb,1,embedded_text,second,exams,assessment,,هيكليات خدمه التوجه,IS434,,2026-03-29,
+7605c0f38223c8cb,1,embedded_text,second,exams,assessment,,أمن و ادارة مخاطر نظم المعلومات,IS444,,2026-04-01,
+cabc4602e2392fcc,1,embedded_text,second,exams,assessment,,معالجة الإشارات الرقمية,IT342,,2026-03-31,
+cabc4602e2392fcc,1,embedded_text,second,exams,assessment,,الإنسان اآللي,IT416,,2026-04-01,
+cabc4602e2392fcc,1,embedded_text,second,exams,assessment,,تكنولوجيا الإتصالات,IT432,,2026-03-30,
+cabc4602e2392fcc,1,embedded_text,second,exams,assessment,,الأمن السيبراني,IT433,,2026-03-28,
+cabc4602e2392fcc,1,embedded_text,second,exams,assessment,,التنقيب في الوسائط المتعددة,IT444,,2026-03-29,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,شبكات الحوسبة السحابية,,,2026-05-16,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,تأمين شبكات الحاسبات,,,2026-05-16,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,الواقع الافتراضي,,,2026-05-16,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,ضمان جودة نظم المعلومات,,,2026-05-16,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,تنظيم وبنية الحاسبات,,,2026-05-16,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,معالجة اللغات الطبيعية,,,2026-05-16,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,رياضيات (1),,,2026-05-16,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,تراكيب محددة,,,2026-05-16,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,إحصاء واحتمالات (1),,,2026-05-16,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,المتحكمات الدقيقة,,,2026-05-17,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,رياضيات (3),,,2026-05-17,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,إدارة مشاريع نظم المعلومات,,,2026-05-17,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,موضوعات مختارة في نظم المعلومات,,,2026-05-17,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,الذكاء الاصطناعي,,,2026-05-17,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,إدارة ومعالجة الملفات,,,2026-05-17,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,برمجيات مفتوحة المصدر,,,2026-05-17,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,موضوعات مختارة في علوم الحاسب,,,2026-05-17,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,موضوعات مختارة في الإنسانيات,,,2026-05-17,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,تحليل البيانات الكبيرة,CS315,,2026-05-17,
+8e1b5f7bde309dfb,1,visual_review,second,exams,assessment,final,لغة إنجليزية (1),,,2026-05-17,
+9f68aceee6f57419,1,ocr_candidate,second,exams,published_code,,,CS342,,,
+9f68aceee6f57419,1,ocr_candidate,second,exams,published_code,,,CS352,,,
+9f68aceee6f57419,1,ocr_candidate,second,exams,published_code,,,IT352,,,
+9f68aceee6f57419,1,ocr_candidate,second,exams,published_code,,,ST222,,,
+7a2f6bd337c51902,1,ocr_candidate,second,exams,published_code,,,DA213,,,
+7a2f6bd337c51902,1,ocr_candidate,second,exams,published_code,,,DA215,,,
+7a2f6bd337c51902,1,ocr_candidate,second,exams,published_code,,,DA216,,,
+7a2f6bd337c51902,1,ocr_candidate,second,exams,published_code,,,DA222,,,
+7a2f6bd337c51902,1,ocr_candidate,second,exams,published_code,,,DA223,,,
+7668e0744a813f17,1,ocr_candidate,second,exams,published_code,,,HU114,,,
+7668e0744a813f17,1,ocr_candidate,second,exams,published_code,,,HU118,,,
+7668e0744a813f17,1,ocr_candidate,second,exams,published_code,,,IT111,,,
+7668e0744a813f17,1,ocr_candidate,second,exams,published_code,,,IT113,,,
+7668e0744a813f17,1,ocr_candidate,second,exams,published_code,,,MA113,,,
+7668e0744a813f17,1,ocr_candidate,second,exams,published_code,,,UNV120,,,
+321897190af146a7,1,ocr_candidate,second,exams,published_code,,,BS103,,,
+321897190af146a7,1,ocr_candidate,second,exams,published_code,,,BS104,,,
+321897190af146a7,1,ocr_candidate,second,exams,published_code,,,DA122,,,
+321897190af146a7,1,ocr_candidate,second,exams,published_code,,,DA211,,,
+321897190af146a7,1,ocr_candidate,second,exams,published_code,,,UNV104,,,
+aec6fa1358d61492,1,ocr_candidate,second,exams,published_code,,,CS341,,,
+aec6fa1358d61492,1,ocr_candidate,second,exams,published_code,,,UNV106,,,
+75f7b6cb201829be,1,ocr_candidate,second,exams,published_code,,,CS315,,,
+75f7b6cb201829be,1,ocr_candidate,second,exams,published_code,,,CS432,,,
+50efeafc23b3e724,1,visual_review,second,exams,assessment,final,مستودع البيانات,IS315,,2026-05-19,
+50efeafc23b3e724,1,visual_review,second,exams,assessment,final,استرجاع المعلومات,IS322,,2026-05-23,
+50efeafc23b3e724,1,visual_review,second,exams,assessment,final,موضوعات مختارة في هندسة البيانات,IS321,,2026-06-02,
+50efeafc23b3e724,1,visual_review,second,exams,assessment,final,أمن وإدارة مخاطر نظم المعلومات,IS342,,2026-06-06,
+50efeafc23b3e724,1,visual_review,second,exams,assessment,final,تطوير نظم المعلومات المستندة إلى الويب,IS317,,2026-06-09,
+50efeafc23b3e724,1,visual_review,second,exams,assessment,final,نظرية المعلومات وضغط البيانات,IS318,,2026-06-13,
+5a0e7f5fb588bf39,1,ocr_candidate,second,exams,published_code,,,IT316,,,
+5a0e7f5fb588bf39,1,ocr_candidate,second,exams,published_code,,,IT318,,,
+5a0e7f5fb588bf39,1,ocr_candidate,second,exams,published_code,,,SE315,,,
+c7edd262ad7792e8,1,ocr_candidate,second,exams,published_code,,,CS455,,,
+c7edd262ad7792e8,1,ocr_candidate,second,exams,published_code,,,CS467,,,
+c7edd262ad7792e8,1,ocr_candidate,second,exams,published_code,,,CS472,,,
+0f5bce3115eefe37,1,ocr_candidate,second,exams,published_code,,,IS444,,,
+db19af93a924f36c,1,ocr_candidate,second,exams,published_code,,,IT342,,,
+db19af93a924f36c,1,ocr_candidate,second,exams,published_code,,,IT433,,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,lecture,أساسيات تكنولوجيا المعلومات,,أ.م.د /عايدة أبوالسعود نصر,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,section,أساسيات تكنولوجيا المعلومات,,م /زينب السيد ابوطالب,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,lecture,أمن وإدارة مخاطر نظم المعلومات,,د /شيماء السيد هجرس,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,أمن وإدارة مخاطر نظم المعلومات,,م.م /آيه محمد حنفى,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,إدارة و نمذجة البيانات الكبيرة,,,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,lecture,إدارة و نمذجة البيانات الكبيرة,,د /إبراهيم محمد جاد,,
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,teaching,section,إدارة ومعالجة الملفات,,,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,إدراة مشاريع نظم المعلومات,,م.م /نهى مصطفى بكرى,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,lecture,احصاء وإحتمالات )(1,,د /هناء عبدالهادى عيسى,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,section,احصاء وإحتمالات )(1,,م /سهيله خلف متولى,,
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,teaching,lecture,احصاء وإحتمالات )(2,,أ.د /نانسى عباس الحفناوى,,
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,teaching,section,احصاء وإحتمالات )(2,,م.م /بسمة محمد الشرقاوى,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,lecture,اساسيات علوم الحاسب,,,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,section,اساسيات علوم الحاسب,,,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,اكتشاف المعرفة,,م.م /إيمان السيد عثمان,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,lecture,الأمن السيبرانى,,أ.م.د /عايدة أبوالسعود نصر,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,الأمن السيبرانى,,م /ساره محمد مبروك,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,الإنسان الألى,,م /زينب السيد ابوطالب,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,lecture,التنقيب فى الوسائط المتعددة,,,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,التنقيب فى الوسائط المتعددة,,م /سهيله خلف متولى,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,section,الحوسبة السحابية,,م /اسراء محمد شهاب,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,الحوسبة السحابية,,م /اسراء محمد شهاب,,
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,teaching,lecture,الذكاء الاصطناعى,,د /احمد محمد سليم,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,section,الذكاء الاصطناعى,,م.م /مروه حسن سلامه,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,section,الكترونيات,,,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,lecture,الكترونيات,,أ.د /نانسى عباس الحفناوى,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,section,الكترونيات,,م /عمار نبيل يونس,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,lecture,المتحكمات الدقيقة,,د /تهانى محمود علام,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,المتحكمات الدقيقة,,م /الاء أمير منصور,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,المترجمات,,,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,section,المترجمات,,م /عمار نبيل يونس,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,section,المعلومات وضغط البيانات,,م.م /آيه محمد حنفى,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,section,المعلومات,,,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,الواقع الإفتراضى,,,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,lecture,الواقع الإفتراضى,,د /مريان وجدى لبيب,,
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,teaching,section,بحوث العمليات,,,,
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,teaching,lecture,بحوث العمليات,,أ.د /نانسى عباس الحفناوى,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,section,بحوث العمليات,,م /سهيله محمد يوسف,,
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,teaching,section,برمجيات مفتوحة المصدر,,م.م /آيه محمد حنفى,,
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,teaching,lecture,بنية الحاسبات,,,,
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,teaching,section,بنية الحاسبات,,م /احمد عصام كمال,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,تحليل البيانات الكبيرة,,,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,lecture,تحليل البيانات الكبيرة,,د /وليد عبدالخالق عليوه,,
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,teaching,lecture,تحليل وتصميم الخوارزميات,,,,
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,teaching,section,تحليل وتصميم الخوارزميات,,,,
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,teaching,lecture,تراسل البيانات,,د /مريان وجدى لبيب,,
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,teaching,section,تراسل البيانات,,م.د /مروه حسن سلامه,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,lecture,تراكيب محددة -رياضيات متقطعة,,أ.م.د /عايدة أبوالسعود نصر,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,section,تراكيب محددة -رياضيات متقطعة,,م /زينب السيد ابوطالب,,
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,teaching,section,تصميم منطقى,,,,
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,teaching,lecture,تصميم منطقى,,أ.م.د /عايدة أبوالسعود نصر,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,lecture,تعلم الآله,,د /احمد محمد سليم,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,تعلم الآله,,م.م /صالح محمد عبدالمطلب,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,lecture,تفاعل الإنسان مع الحاسب,,,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,تفاعل الإنسان مع الحاسب,,م /هاجر أسامه نجم,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,lecture,تكنولوجيا الإتصالات,,د /أروه عصام أبوالوفا,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,تكنولوجيا الإتصالات,,م /احمد عصام كمال,,
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,teaching,lecture,تكنولوجيا الويب,,أ.م.د /أمنية جمال الدين البربرى,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,section,تكنولوجيا الويب,,م.م /بسمة محمد الشرقاوى,,
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,teaching,section,تكنولوجيا الويب,,م.م /بسمة محمد الشرقاوى,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,section,رياضيات )(1,,,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,lecture,رياضيات )(1,,أ.د /نانسى عباس الحفناوى,,
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,teaching,section,رياضيات )(3,,,,
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,teaching,lecture,رياضيات )(3,,د /هناء عبدالهادى عيسى,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,lecture,شبكات الحوسبة السحابية,,,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,section,شبكات الحوسبة السحابية,,م /احمد عصام كمال,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,شبكات الحوسبة السحابية,,م /احمد عصام كمال,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,ضمان جودة نظم المعلومات,,,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,lecture,قواعد البيانات,,,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,lecture,كتابه التقارير الفنيه,,د /شيماء السيد هجرس,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,lecture,لغة إنجليزية )(1,,د /وليد سمير عطوه,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,lecture,معالجة الاشارات الرقمية,,د /مريان وجدى لبيب,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,section,معالجة الاشارات الرقمية,,م.م /مروه حسن سلامه,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,معالجة الاشارات الرقمية,,م.م /مروه حسن سلامه,,
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,teaching,section,مقدمة فى نظم قواعد البيانات,,,,
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,teaching,lecture,مقدمة فى نظم قواعد البيانات,,أ.م.د /أمنية جمال الدين البربرى,,
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,teaching,lecture,موضوعات مختارة فى الإنسانيات,,د /احمد محمد سليم,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,lecture,موضوعات مختارة فى قواعد البيانات,,د /شيماء السيد هجرس,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,موضوعات مختارة فى قواعد البيانات,,م.م /نهى مصطفى بكرى,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,lecture,موضوعات مختارة فى هندسة البيانات,,,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,section,نظم التشغيل متقدم,,,,
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,teaching,lecture,نظم التشغيل متقدم,,د /احمد محمد سليم,,
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,teaching,lecture,هندسة البرمجيات متقدم,,د /أروه عصام أبوالوفا,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,section,هندسة البرمجيات متقدم,,م.م /بسمة محمد الشرقاوى,,
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,teaching,section,هندسة البرمجيات متقدم,,م.م /بسمة محمد الشرقاوى,,
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,teaching,lecture,هياكل البيانات متقدم,,د /مصطفى محمد العشرى,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,section,هياكل البيانات متقدم,,م /هاجر أسامه نجم,,
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,teaching,section,هياكل البيانات متقدم,,م /هاجر أسامه نجم,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,lecture,هيكليات خدمية التوجه,,أ.م.د /إيمان محمد البقرى,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,teaching,section,هيكليات خدمية التوجه,,م.م /إيمان السيد عثمان,,
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,teaching,section,هيكليات خدمية التوجه,,م.م /إيمان السيد عثمان,,
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل 1
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل 2
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل C
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل D
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل E
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل F
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل G
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل H
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,location,laboratory,,,,,معمل 2
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,location,laboratory,,,,,معمل C
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,location,laboratory,,,,,معمل D
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,location,laboratory,,,,,معمل 1
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,location,laboratory,,,,,معمل 2
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,location,laboratory,,,,,معمل F
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,location,laboratory,,,,,معمل G
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,location,laboratory,,,,,معمل H
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,location,laboratory,,,,,معمل 1
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,location,laboratory,,,,,معمل 2
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,location,laboratory,,,,,معمل D
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,location,laboratory,,,,,معمل G
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,location,laboratory,,,,,معمل H
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,location,laboratory,,,,,معمل 1
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,location,laboratory,,,,,معمل 2
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,location,laboratory,,,,,معمل C
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,location,laboratory,,,,,معمل D
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,location,laboratory,,,,,معمل E
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,location,laboratory,,,,,معمل F
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,location,laboratory,,,,,معمل G
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 1
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 2
+c235dc7aaffc4cd0,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 3
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 1
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 2
+c235dc7aaffc4cd0,3,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 3
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 1
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 2
+c235dc7aaffc4cd0,5,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 3
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 1
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 2
+c235dc7aaffc4cd0,7,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 3
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 1
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 2
+c235dc7aaffc4cd0,9,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 3
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,lecture,أساسيات تكنولوجيا المعلومات,,أ.م.د /عايدة أبوالسعود نصر,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,section,أساسيات تكنولوجيا المعلومات,,م /زينب السيد ابوطالب,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,lecture,احصاء وإحتمالات )(1,,د /هناء عبدالهادى عيسى,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,section,احصاء وإحتمالات )(1,,م /سهيله خلف متولى,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,lecture,اساسيات علوم الحاسب,,,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,section,اساسيات علوم الحاسب,,,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,lecture,الكترونيات,,أ.د /نانسى عباس الحفناوى,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,section,الكترونيات,,م /عمار نبيل يونس,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,lecture,تراكيب محددة -رياضيات متقطعة,,أ.م.د /عايدة أبوالسعود نصر,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,section,تراكيب محددة -رياضيات متقطعة,,م /زينب السيد ابوطالب,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,section,رياضيات )(1,,,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,lecture,رياضيات )(1,,أ.د /نانسى عباس الحفناوى,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,lecture,كتابه التقارير الفنيه,,د /شيماء السيد هجرس,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,lecture,لغة إنجليزية )(1,,د /وليد سمير عطوه,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,teaching,lecture,موضوعات مختارة فى الإنسانيات,,د /احمد محمد سليم,,
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل 2
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل C
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل D
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 1
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 2
+a927fbdba4b9bd4e,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 3
+cf557145e4f63f42,1,embedded_text,summer,teaching,teaching,section,إدارة ومعالجة الملفات,,,,
+cf557145e4f63f42,1,embedded_text,summer,teaching,teaching,lecture,الذكاء الاصطناعى,,د /احمد محمد سليم,,
+cf557145e4f63f42,1,embedded_text,summer,teaching,teaching,section,برمجيات مفتوحة المصدر,,م.م /آيه محمد حنفى,,
+cf557145e4f63f42,1,embedded_text,summer,teaching,teaching,lecture,بنية الحاسبات,,,,
+cf557145e4f63f42,1,embedded_text,summer,teaching,teaching,section,بنية الحاسبات,,م /احمد عصام كمال,,
+cf557145e4f63f42,1,embedded_text,summer,teaching,teaching,lecture,تراسل البيانات,,د /مريان وجدى لبيب,,
+cf557145e4f63f42,1,embedded_text,summer,teaching,teaching,section,تراسل البيانات,,م.د /مروه حسن سلامه,,
+cf557145e4f63f42,1,embedded_text,summer,teaching,teaching,lecture,نظم التشغيل متقدم,,د /احمد محمد سليم,,
+cf557145e4f63f42,1,embedded_text,summer,teaching,teaching,lecture,هندسة البرمجيات متقدم,,د /أروه عصام أبوالوفا,,
+cf557145e4f63f42,1,embedded_text,summer,teaching,teaching,section,هندسة البرمجيات متقدم,,م.م /بسمة محمد الشرقاوى,,
+cf557145e4f63f42,1,embedded_text,summer,teaching,teaching,lecture,هياكل البيانات متقدم,,د /مصطفى محمد العشرى,,
+cf557145e4f63f42,1,embedded_text,summer,teaching,teaching,section,هياكل البيانات متقدم,,م /هاجر أسامه نجم,,
+cf557145e4f63f42,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل 1
+cf557145e4f63f42,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل 2
+cf557145e4f63f42,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل D
+cf557145e4f63f42,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل G
+cf557145e4f63f42,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل H
+cf557145e4f63f42,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 1
+cf557145e4f63f42,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 2
+cf557145e4f63f42,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 3
+f1cd7055c38992f9,1,embedded_text,summer,teaching,teaching,lecture,احصاء وإحتمالات )(2,,أ.د /نانسى عباس الحفناوى,,
+f1cd7055c38992f9,1,embedded_text,summer,teaching,teaching,section,احصاء وإحتمالات )(2,,م.م /بسمة محمد الشرقاوى,,
+f1cd7055c38992f9,1,embedded_text,summer,teaching,teaching,section,بحوث العمليات,,,,
+f1cd7055c38992f9,1,embedded_text,summer,teaching,teaching,lecture,بحوث العمليات,,أ.د /نانسى عباس الحفناوى,,
+f1cd7055c38992f9,1,embedded_text,summer,teaching,teaching,lecture,تحليل وتصميم الخوارزميات,,,,
+f1cd7055c38992f9,1,embedded_text,summer,teaching,teaching,section,تحليل وتصميم الخوارزميات,,,,
+f1cd7055c38992f9,1,embedded_text,summer,teaching,teaching,section,تصميم منطقى,,,,
+f1cd7055c38992f9,1,embedded_text,summer,teaching,teaching,lecture,تصميم منطقى,,أ.م.د /عايدة أبوالسعود نصر,,
+f1cd7055c38992f9,1,embedded_text,summer,teaching,teaching,lecture,تكنولوجيا الويب,,أ.م.د /أمنية جمال الدين البربرى,,
+f1cd7055c38992f9,1,embedded_text,summer,teaching,teaching,section,تكنولوجيا الويب,,م.م /بسمة محمد الشرقاوى,,
+f1cd7055c38992f9,1,embedded_text,summer,teaching,teaching,section,رياضيات )(3,,,,
+f1cd7055c38992f9,1,embedded_text,summer,teaching,teaching,lecture,رياضيات )(3,,د /هناء عبدالهادى عيسى,,
+f1cd7055c38992f9,1,embedded_text,summer,teaching,teaching,section,مقدمة فى نظم قواعد البيانات,,,,
+f1cd7055c38992f9,1,embedded_text,summer,teaching,teaching,lecture,مقدمة فى نظم قواعد البيانات,,أ.م.د /أمنية جمال الدين البربرى,,
+f1cd7055c38992f9,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل 1
+f1cd7055c38992f9,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل 2
+f1cd7055c38992f9,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل F
+f1cd7055c38992f9,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل G
+f1cd7055c38992f9,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل H
+f1cd7055c38992f9,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 1
+f1cd7055c38992f9,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 2
+f1cd7055c38992f9,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 3
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,lecture,أمن وإدارة مخاطر نظم المعلومات,,د /شيماء السيد هجرس,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,أمن وإدارة مخاطر نظم المعلومات,,م.م /آيه محمد حنفى,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,إدارة و نمذجة البيانات الكبيرة,,,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,lecture,إدارة و نمذجة البيانات الكبيرة,,د /إبراهيم محمد جاد,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,إدراة مشاريع نظم المعلومات,,م.م /نهى مصطفى بكرى,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,اكتشاف المعرفة,,م.م /إيمان السيد عثمان,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,lecture,الأمن السيبرانى,,أ.م.د /عايدة أبوالسعود نصر,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,الأمن السيبرانى,,م /ساره محمد مبروك,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,الإنسان الألى,,م /زينب السيد ابوطالب,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,lecture,التنقيب فى الوسائط المتعددة,,,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,التنقيب فى الوسائط المتعددة,,م /سهيله خلف متولى,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,الحوسبة السحابية,,م /اسراء محمد شهاب,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,lecture,المتحكمات الدقيقة,,د /تهانى محمود علام,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,المتحكمات الدقيقة,,م /الاء أمير منصور,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,المترجمات,,,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,الواقع الإفتراضى,,,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,lecture,الواقع الإفتراضى,,د /مريان وجدى لبيب,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,تحليل البيانات الكبيرة,,,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,lecture,تحليل البيانات الكبيرة,,د /وليد عبدالخالق عليوه,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,lecture,تعلم الآله,,د /احمد محمد سليم,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,تعلم الآله,,م.م /صالح محمد عبدالمطلب,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,تفاعل الإنسان مع الحاسب,,م /هاجر أسامه نجم,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,lecture,تكنولوجيا الإتصالات,,د /أروه عصام أبوالوفا,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,تكنولوجيا الإتصالات,,م /احمد عصام كمال,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,lecture,شبكات الحوسبة السحابية,,,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,شبكات الحوسبة السحابية,,م /احمد عصام كمال,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,ضمان جودة نظم المعلومات,,,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,lecture,معالجة الاشارات الرقمية,,د /مريان وجدى لبيب,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,معالجة الاشارات الرقمية,,م.م /مروه حسن سلامه,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,lecture,موضوعات مختارة فى قواعد البيانات,,د /شيماء السيد هجرس,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,موضوعات مختارة فى قواعد البيانات,,م.م /نهى مصطفى بكرى,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,lecture,موضوعات مختارة فى هندسة البيانات,,,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,lecture,هيكليات خدمية التوجه,,أ.م.د /إيمان محمد البقرى,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,teaching,section,هيكليات خدمية التوجه,,م.م /إيمان السيد عثمان,,
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل 1
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل 2
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل C
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل D
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل E
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل F
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل G
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 1
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 2
+a0a4afa2375a04fe,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 3
+587dfacdee9728e7,1,embedded_text,summer,teaching,teaching,lecture,برمجة )(1,,أ.م.د /أسامه عبدالهادى غنيم,,
+587dfacdee9728e7,1,embedded_text,summer,teaching,teaching,section,برمجة )(1,,م /عمر خالد رزق,,
+587dfacdee9728e7,1,embedded_text,summer,teaching,teaching,lecture,رياضيات )(2,,د /مصطفى محمد العشرى,,
+587dfacdee9728e7,1,embedded_text,summer,teaching,teaching,section,رياضيات )(2,,م /اسراء محمد شهاب,,
+587dfacdee9728e7,1,embedded_text,summer,teaching,teaching,lecture,طرق أمثلية,,أ.د /نانسى عباس الحفناوى,,
+587dfacdee9728e7,1,embedded_text,summer,teaching,teaching,section,طرق أمثلية,,م /نجوى محمد عبدالعاطى,,
+587dfacdee9728e7,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل 1
+587dfacdee9728e7,1,embedded_text,summer,teaching,location,laboratory,,,,,معمل 2
+587dfacdee9728e7,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 1
+587dfacdee9728e7,1,embedded_text,summer,teaching,location,lecture_hall,,,,,مدرج 2
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,BS111,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,BS112,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,BS114,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,BS116,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,BS117,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,CS111,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,CS211,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,CS212,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,CS311,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,CS312,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,CS313,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,CS315,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,CS412,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,CS413,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,CS414,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IS111,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IS311,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IS312,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IS313,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IS341,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IS351,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IS411,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IT211,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IT311,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IT312,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IT313,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IT314,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IT315,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IT332,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,IT411,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,SE211,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,published_code,,,UNV113,,,
+4f50b73ec399f74c,1,embedded_text,first,exams,assessment_date,,,,,2026-11-07,
+4f50b73ec399f74c,1,embedded_text,first,exams,assessment_date,,,,,2026-11-08,
+4f50b73ec399f74c,1,embedded_text,first,exams,assessment_date,,,,,2026-11-09,
+4f50b73ec399f74c,1,embedded_text,first,exams,assessment_date,,,,,2026-11-10,
+4f50b73ec399f74c,1,embedded_text,first,exams,assessment_date,,,,,2026-11-11,
+4f50b73ec399f74c,1,embedded_text,first,exams,assessment_date,,,,,2026-11-12,
+a73446afd050ef67,1,embedded_text,first,exams,assessment,,رياضيات (1),BS111,,2026-11-10,
+a73446afd050ef67,1,embedded_text,first,exams,assessment,,إحصاء واحتمالات (1),BS116,,2026-11-12,
+a73446afd050ef67,1,embedded_text,first,exams,assessment,,مقدمة في نظم المعلومات,IS111,,2026-11-08,
+8c891b45463cac1d,1,embedded_text,first,exams,assessment,,بحوث العمليات,BS117,,2026-11-08,
+8c891b45463cac1d,1,embedded_text,first,exams,assessment,,برمجة شيئية,CS211,,2026-11-12,
+8c891b45463cac1d,1,embedded_text,first,exams,assessment,,تصميم المنطقي,IT211,,2026-11-10,
+87252dfd368071d7,1,embedded_text,first,exams,assessment,,أمن الحاسب,CS311,,2026-11-12,
+87252dfd368071d7,1,embedded_text,first,exams,assessment,,تنظيم وبنية الحاسبات,CS312,,2026-11-10,
+211f10dc7c2f8f62,1,embedded_text,first,exams,assessment,,تعلم اآللة,CS315,,2026-11-12,
+211f10dc7c2f8f62,1,embedded_text,first,exams,assessment,,نظم إدارة قواعد البيانات,IS312,,2026-11-10,
+211f10dc7c2f8f62,1,embedded_text,first,exams,assessment,,معالجة وتحليل البيانات,IS351,,2026-11-09,
+f929032dff7d2e0a,1,embedded_text,first,exams,assessment,,التعرف عىل الأنماط,IT312,,2026-11-10,
+f929032dff7d2e0a,1,embedded_text,first,exams,assessment,,المعالجات الدقيقة,IT315,,2026-11-12,
+d11b479c6bc00f86,1,embedded_text,first,exams,assessment,,التنقيب في البيانات,IS411,,2026-11-10,
+693ce4307bee0f6e,1,embedded_text,first,exams,assessment,,تأمني شبكات الحاسبات والمعلومات,IT313,,2026-11-12,
+693ce4307bee0f6e,1,embedded_text,first,exams,assessment,,تصور اآللة,IT332,,2026-11-10,
+693ce4307bee0f6e,1,embedded_text,first,exams,assessment,,أنظمة الروبوت,IT411,,2026-11-07,
+7aa5dbbefea12993,1,embedded_text,first,exams,assessment,,رياضيات (1),BS101,,2026-11-09,
+7aa5dbbefea12993,1,embedded_text,first,exams,assessment,,رياضيات متقطعة,BS102,,2026-11-08,
+7aa5dbbefea12993,1,embedded_text,first,exams,assessment,,برمجة (1),DA112,,2026-11-10,
+59d1ffffa3a6052c,1,embedded_text,first,exams,assessment,,تصميم دوائر منطقية,DA231,,2026-11-07,
+59d1ffffa3a6052c,1,embedded_text,first,exams,assessment,,تسويق ومبيعات,UNV107,,2026-11-12,
+59d1ffffa3a6052c,1,embedded_text,first,exams,assessment,,كتابة التقارير الفنية,UNV201,,2026-11-08,
+b221be04ca324069,1,embedded_text,first,exams,assessment,,موضوعات مختارة في الذكاء الاصطناعي,DA315,,2026-11-12,
+b221be04ca324069,1,embedded_text,first,exams,assessment,,برمجة علوم البيانات,DA321,,2026-11-07,
+b221be04ca324069,1,embedded_text,first,exams,assessment,,أساسيات اسرتجاع البيانات,DA322,,2026-11-08,
+54bab98e7daa1d22,1,embedded_text,first,teaching,teaching,lecture,أساسيات نظم المعلومات وتحليل البيانات,,أ.م.د هاني الغايش,,
+54bab98e7daa1d22,2,embedded_text,first,teaching,teaching,lecture,أساسيات نظم المعلومات وتحليل البيانات,,أ.م.د هاني الغايش,,
+54bab98e7daa1d22,1,embedded_text,first,teaching,teaching,section,أساسيات نظم المعلومات وتحليل البيانات,,م.م بسمة محمد,,
+54bab98e7daa1d22,2,embedded_text,first,teaching,teaching,section,أساسيات نظم المعلومات وتحليل البيانات,,م.م بسمة محمد,,
+54bab98e7daa1d22,1,embedded_text,first,teaching,teaching,lecture,برمجة (1),,أ.م.د أسامة غنيم,,
+54bab98e7daa1d22,2,embedded_text,first,teaching,teaching,lecture,برمجة (1),,أ.م.د أسامة غنيم,,
+54bab98e7daa1d22,1,embedded_text,first,teaching,teaching,section,برمجة (1),,م عمر خالد,,
+54bab98e7daa1d22,2,embedded_text,first,teaching,teaching,section,برمجة (1),,م عمر خالد,,
+54bab98e7daa1d22,1,embedded_text,first,teaching,teaching,lecture,رياضيات (1),,أ.د نانيس الحفناوي,,
+54bab98e7daa1d22,2,embedded_text,first,teaching,teaching,lecture,رياضيات (1),,أ.د نانيس الحفناوي,,
+54bab98e7daa1d22,1,embedded_text,first,teaching,teaching,section,رياضيات (1),,م إسراء محمد,,
+54bab98e7daa1d22,2,embedded_text,first,teaching,teaching,section,رياضيات (1),,م إسراء محمد,,
+54bab98e7daa1d22,1,embedded_text,first,teaching,teaching,lecture,رياضيات متقطعة,,د مصطفى العشري,,
+54bab98e7daa1d22,2,embedded_text,first,teaching,teaching,lecture,رياضيات متقطعة,,د مصطفى العشري,,
+54bab98e7daa1d22,1,embedded_text,first,teaching,teaching,section,رياضيات متقطعة,,م سهيلة محمد,,
+54bab98e7daa1d22,2,embedded_text,first,teaching,teaching,section,رياضيات متقطعة,,م سهيلة محمد,,
+54bab98e7daa1d22,1,embedded_text,first,teaching,teaching,lecture,لغة إنجلزيية (1),,د وليد سمري,,
+54bab98e7daa1d22,2,embedded_text,first,teaching,teaching,lecture,لغة إنجلزيية (1),,د وليد سمري,,
+54bab98e7daa1d22,1,embedded_text,first,teaching,teaching,lecture,مقدمة في علوم الحاسب,,د هناء عيىس,,
+54bab98e7daa1d22,2,embedded_text,first,teaching,teaching,lecture,مقدمة في علوم الحاسب,,د هناء عيىس,,
+54bab98e7daa1d22,1,embedded_text,first,teaching,teaching,section,مقدمة في علوم الحاسب,,م أحمد إبراهيم,,
+54bab98e7daa1d22,2,embedded_text,first,teaching,teaching,section,مقدمة في علوم الحاسب,,م أحمد إبراهيم,,
+54bab98e7daa1d22,1,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+54bab98e7daa1d22,1,embedded_text,first,teaching,location,laboratory,,,,,معمل 2
+54bab98e7daa1d22,2,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+54bab98e7daa1d22,2,embedded_text,first,teaching,location,laboratory,,,,,معمل 2
+54bab98e7daa1d22,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+54bab98e7daa1d22,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+54bab98e7daa1d22,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+54bab98e7daa1d22,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+54bab98e7daa1d22,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+54bab98e7daa1d22,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,teaching,lecture,أساسيات اسرتجاع البيانات,,أ.م.د أمنية الرببري,,
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,teaching,lecture,أساسيات اسرتجاع البيانات,,أ.م.د أمنية الرببري,,
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,teaching,section,أساسيات اسرتجاع البيانات,,م.م نهى مصطفى,,
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,teaching,section,أساسيات اسرتجاع البيانات,,م.م نهى مصطفى,,
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,teaching,lecture,التنقيب عن البيانات,,د شيماء هجرس,,
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,teaching,lecture,التنقيب عن البيانات,,د شيماء هجرس,,
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,teaching,section,التنقيب عن البيانات,,م.م نهى مصطفى,,
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,teaching,section,التنقيب عن البيانات,,م.م نهى مصطفى,,
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,teaching,lecture,برمجة علوم البيانات,,أ.م.د هاني الغايش,,
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,teaching,lecture,برمجة علوم البيانات,,أ.م.د هاني الغايش,,
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,teaching,section,برمجة علوم البيانات,,م زينب السيد,,
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,teaching,section,برمجة علوم البيانات,,م زينب السيد,,
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,teaching,lecture,تعلم اآللة والتعرف على الأنماط,,د مريان وجدي,,
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,teaching,lecture,تعلم اآللة والتعرف على الأنماط,,د مريان وجدي,,
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,teaching,section,تعلم اآللة والتعرف على الأنماط,,م زينب السيد,,
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,teaching,section,تعلم اآللة والتعرف على الأنماط,,م زينب السيد,,
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,teaching,lecture,معالجة الصور,,د مريان وجدي,,
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,teaching,lecture,معالجة الصور,,د مريان وجدي,,
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,teaching,section,معالجة الصور,,م أحمد عصام,,
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,teaching,section,معالجة الصور,,م أحمد عصام,,
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,teaching,lecture,موضوعات مختارة في الذكاء الاصطناعي,,د أحمد سليم,,
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,teaching,lecture,موضوعات مختارة في الذكاء الاصطناعي,,د أحمد سليم,,
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,teaching,section,موضوعات مختارة في الذكاء الاصطناعي,,م رحمة أسامة,,
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,teaching,section,موضوعات مختارة في الذكاء الاصطناعي,,م رحمة أسامة,,
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+bc6b9825aaf7ec69,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+bc6b9825aaf7ec69,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+03fbe25462d2108e,1,embedded_text,first,teaching,teaching,lecture,إحصاء واحتمالات,,د محمد عزت,,
+03fbe25462d2108e,2,embedded_text,first,teaching,teaching,lecture,إحصاء واحتمالات,,د محمد عزت,,
+03fbe25462d2108e,1,embedded_text,first,teaching,teaching,section,إحصاء واحتمالات,,م سهيلة خلف,,
+03fbe25462d2108e,2,embedded_text,first,teaching,teaching,section,إحصاء واحتمالات,,م سهيلة خلف,,
+03fbe25462d2108e,1,embedded_text,first,teaching,teaching,lecture,الذكاء الاصطناعي,,د أحمد سليم,,
+03fbe25462d2108e,2,embedded_text,first,teaching,teaching,lecture,الذكاء الاصطناعي,,د أحمد سليم,,
+03fbe25462d2108e,1,embedded_text,first,teaching,teaching,section,الذكاء الاصطناعي,,م نجوى محمد,,
+03fbe25462d2108e,2,embedded_text,first,teaching,teaching,section,الذكاء الاصطناعي,,م نجوى محمد,,
+03fbe25462d2108e,1,embedded_text,first,teaching,teaching,lecture,تسويق ومبيعات,,د أروى أبو الوفا,,
+03fbe25462d2108e,2,embedded_text,first,teaching,teaching,lecture,تسويق ومبيعات,,د أروى أبو الوفا,,
+03fbe25462d2108e,1,embedded_text,first,teaching,teaching,lecture,تصميم دوائر منطقية,,أ.م.د عايدة نصر,,
+03fbe25462d2108e,2,embedded_text,first,teaching,teaching,lecture,تصميم دوائر منطقية,,أ.م.د عايدة نصر,,
+03fbe25462d2108e,1,embedded_text,first,teaching,teaching,section,تصميم دوائر منطقية,,م سهيلة خلف,,
+03fbe25462d2108e,2,embedded_text,first,teaching,teaching,section,تصميم دوائر منطقية,,م سهيلة خلف,,
+03fbe25462d2108e,1,embedded_text,first,teaching,teaching,lecture,كتابة التقارير الفنية,,د شيماء هجرس,,
+03fbe25462d2108e,2,embedded_text,first,teaching,teaching,lecture,كتابة التقارير الفنية,,د شيماء هجرس,,
+03fbe25462d2108e,1,embedded_text,first,teaching,teaching,lecture,هياكل البيانات والخوارزميات,,د وليد عبد الخالق,,
+03fbe25462d2108e,2,embedded_text,first,teaching,teaching,lecture,هياكل البيانات والخوارزميات,,د وليد عبد الخالق,,
+03fbe25462d2108e,1,embedded_text,first,teaching,teaching,section,هياكل البيانات والخوارزميات,,م عمار نبيل,,
+03fbe25462d2108e,2,embedded_text,first,teaching,teaching,section,هياكل البيانات والخوارزميات,,م عمار نبيل,,
+03fbe25462d2108e,1,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+03fbe25462d2108e,1,embedded_text,first,teaching,location,laboratory,,,,,معمل 2
+03fbe25462d2108e,2,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+03fbe25462d2108e,2,embedded_text,first,teaching,location,laboratory,,,,,معمل 2
+03fbe25462d2108e,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+03fbe25462d2108e,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+03fbe25462d2108e,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+03fbe25462d2108e,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+03fbe25462d2108e,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+03fbe25462d2108e,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,lecture,أساسيات علوم الحاسب,,أ.م.د أسامة غنيم,,
+5db2a565c792b503,2,embedded_text,first,teaching,teaching,lecture,أساسيات علوم الحاسب,,أ.م.د أسامة غنيم,,
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,section,أساسيات علوم الحاسب,,م أحمد الجبالي,,
+5db2a565c792b503,2,embedded_text,first,teaching,teaching,section,أساسيات علوم الحاسب,,م أحمد الجبالي,,
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,section,أساسيات علوم الحاسب,,م روان الصواف,,
+5db2a565c792b503,2,embedded_text,first,teaching,teaching,section,أساسيات علوم الحاسب,,م روان الصواف,,
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,section,أساسيات علوم الحاسب,,م ياسمني,,
+5db2a565c792b503,2,embedded_text,first,teaching,teaching,section,أساسيات علوم الحاسب,,م ياسمني,,
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,lecture,إحصاء واحتمالات (1),,,,
+5db2a565c792b503,2,embedded_text,first,teaching,teaching,lecture,إحصاء واحتمالات (1),,,,
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,section,إحصاء واحتمالات (1),,م أحمد الجبالي,,
+5db2a565c792b503,2,embedded_text,first,teaching,teaching,section,إحصاء واحتمالات (1),,م أحمد الجبالي,,
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,lecture,رياضيات (1),,أ.د نانيس الحفناوي,,
+5db2a565c792b503,2,embedded_text,first,teaching,teaching,lecture,رياضيات (1),,أ.د نانيس الحفناوي,,
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,section,رياضيات (1),,م إسراء محمد,,
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,section,رياضيات (1),,م.م إيمان السيد,,
+5db2a565c792b503,2,embedded_text,first,teaching,teaching,section,رياضيات (1),,م.م إيمان السيد,,
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,lecture,رياضيات متقطعة,,,,
+5db2a565c792b503,2,embedded_text,first,teaching,teaching,lecture,رياضيات متقطعة,,,,
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,section,رياضيات متقطعة,,م آالء أمري,,
+5db2a565c792b503,2,embedded_text,first,teaching,teaching,section,رياضيات متقطعة,,م آالء أمري,,
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,lecture,لغة إنجلزيية (1),,د وليد سمري,,
+5db2a565c792b503,2,embedded_text,first,teaching,teaching,lecture,لغة إنجلزيية (1),,د وليد سمري,,
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,lecture,مقدمة في نظم المعلومات,,أ.م.د أمنية الرببري,,
+5db2a565c792b503,2,embedded_text,first,teaching,teaching,lecture,مقدمة في نظم المعلومات,,أ.م.د أمنية الرببري,,
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,section,مقدمة في نظم المعلومات,,م ياسمني,,
+5db2a565c792b503,2,embedded_text,first,teaching,teaching,section,مقدمة في نظم المعلومات,,م ياسمني,,
+5db2a565c792b503,1,embedded_text,first,teaching,teaching,section,مقدمة في نظم المعلومات,,م.م نهى مصطفى,,
+5db2a565c792b503,2,embedded_text,first,teaching,teaching,section,مقدمة في نظم المعلومات,,م.م نهى مصطفى,,
+5db2a565c792b503,1,embedded_text,first,teaching,location,lecture_hall,,,,,المركزي السفلي
+5db2a565c792b503,1,embedded_text,first,teaching,location,lecture_hall,,,,,المركزي العلوي
+5db2a565c792b503,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+5db2a565c792b503,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+5db2a565c792b503,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+5db2a565c792b503,2,embedded_text,first,teaching,location,lecture_hall,,,,,المركزي السفلي
+5db2a565c792b503,2,embedded_text,first,teaching,location,lecture_hall,,,,,المركزي العلوي
+5db2a565c792b503,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+5db2a565c792b503,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+5db2a565c792b503,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+73fe32dc788abe98,1,embedded_text,first,teaching,teaching,lecture,أمن الحاسب,,د مصطفى العشري,,
+73fe32dc788abe98,2,embedded_text,first,teaching,teaching,lecture,أمن الحاسب,,د مصطفى العشري,,
+73fe32dc788abe98,1,embedded_text,first,teaching,teaching,section,أمن الحاسب,,م عمار نبيل,,
+73fe32dc788abe98,2,embedded_text,first,teaching,teaching,section,أمن الحاسب,,م عمار نبيل,,
+73fe32dc788abe98,1,embedded_text,first,teaching,teaching,lecture,الذكاء الاصطناعي,,د أحمد سليم,,
+73fe32dc788abe98,2,embedded_text,first,teaching,teaching,lecture,الذكاء الاصطناعي,,د أحمد سليم,,
+73fe32dc788abe98,1,embedded_text,first,teaching,teaching,section,الذكاء الاصطناعي,,م عمر خالد,,
+73fe32dc788abe98,2,embedded_text,first,teaching,teaching,section,الذكاء الاصطناعي,,م عمر خالد,,
+73fe32dc788abe98,1,embedded_text,first,teaching,teaching,lecture,الرسم بالحاسب,,د مروة سالمة,,
+73fe32dc788abe98,2,embedded_text,first,teaching,teaching,lecture,الرسم بالحاسب,,د مروة سالمة,,
+73fe32dc788abe98,1,embedded_text,first,teaching,teaching,section,الرسم بالحاسب,,م سهيلة محمد,,
+73fe32dc788abe98,2,embedded_text,first,teaching,teaching,section,الرسم بالحاسب,,م سهيلة محمد,,
+73fe32dc788abe98,1,embedded_text,first,teaching,teaching,lecture,تحليل وتصميم نظم المعلومات,,د شيماء هجرس,,
+73fe32dc788abe98,2,embedded_text,first,teaching,teaching,lecture,تحليل وتصميم نظم المعلومات,,د شيماء هجرس,,
+73fe32dc788abe98,1,embedded_text,first,teaching,teaching,section,تحليل وتصميم نظم المعلومات,,م مروة,,
+73fe32dc788abe98,2,embedded_text,first,teaching,teaching,section,تحليل وتصميم نظم المعلومات,,م مروة,,
+73fe32dc788abe98,1,embedded_text,first,teaching,teaching,section,تحليل وتصميم نظم المعلومات,,م.م بسمة محمد,,
+73fe32dc788abe98,2,embedded_text,first,teaching,teaching,section,تحليل وتصميم نظم المعلومات,,م.م بسمة محمد,,
+73fe32dc788abe98,1,embedded_text,first,teaching,teaching,lecture,تفاعل الإنسان مع الحاسب,,د وليد عبد الخالق,,
+73fe32dc788abe98,2,embedded_text,first,teaching,teaching,lecture,تفاعل الإنسان مع الحاسب,,د وليد عبد الخالق,,
+73fe32dc788abe98,1,embedded_text,first,teaching,teaching,section,تفاعل الإنسان مع الحاسب,,م هاجر أسامة,,
+73fe32dc788abe98,2,embedded_text,first,teaching,teaching,section,تفاعل الإنسان مع الحاسب,,م هاجر أسامة,,
+73fe32dc788abe98,1,embedded_text,first,teaching,teaching,lecture,تنظيم وبنية الحاسبات,,د هناء عيىس,,
+73fe32dc788abe98,2,embedded_text,first,teaching,teaching,lecture,تنظيم وبنية الحاسبات,,د هناء عيىس,,
+73fe32dc788abe98,1,embedded_text,first,teaching,teaching,section,تنظيم وبنية الحاسبات,,م إسراء محمد,,
+73fe32dc788abe98,2,embedded_text,first,teaching,teaching,section,تنظيم وبنية الحاسبات,,م إسراء محمد,,
+73fe32dc788abe98,1,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+73fe32dc788abe98,1,embedded_text,first,teaching,location,laboratory,,,,,معمل 2
+73fe32dc788abe98,2,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+73fe32dc788abe98,2,embedded_text,first,teaching,location,laboratory,,,,,معمل 2
+73fe32dc788abe98,1,embedded_text,first,teaching,location,lecture_hall,,,,,المركزي العلوي
+73fe32dc788abe98,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+73fe32dc788abe98,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+73fe32dc788abe98,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+73fe32dc788abe98,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+73fe32dc788abe98,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+73fe32dc788abe98,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+3068c23fe101f92c,1,embedded_text,first,teaching,teaching,lecture,إدارة ومعالجة الملفات,,أ.م.د هاني الغايش,,
+3068c23fe101f92c,2,embedded_text,first,teaching,teaching,lecture,إدارة ومعالجة الملفات,,أ.م.د هاني الغايش,,
+3068c23fe101f92c,1,embedded_text,first,teaching,teaching,section,إدارة ومعالجة الملفات,,م.م نهى مصطفى,,
+3068c23fe101f92c,2,embedded_text,first,teaching,teaching,section,إدارة ومعالجة الملفات,,م.م نهى مصطفى,,
+3068c23fe101f92c,1,embedded_text,first,teaching,teaching,lecture,الذكاء الاصطناعي,,د أحمد سليم,,
+3068c23fe101f92c,2,embedded_text,first,teaching,teaching,lecture,الذكاء الاصطناعي,,د أحمد سليم,,
+3068c23fe101f92c,1,embedded_text,first,teaching,teaching,section,الذكاء الاصطناعي,,م عمر خالد,,
+3068c23fe101f92c,2,embedded_text,first,teaching,teaching,section,الذكاء الاصطناعي,,م عمر خالد,,
+3068c23fe101f92c,1,embedded_text,first,teaching,teaching,section,الذكاء الاصطناعي,,م نجوى محمد,,
+3068c23fe101f92c,2,embedded_text,first,teaching,teaching,section,الذكاء الاصطناعي,,م نجوى محمد,,
+3068c23fe101f92c,1,embedded_text,first,teaching,teaching,lecture,تحليل وتصميم نظم المعلومات,,د شيماء هجرس,,
+3068c23fe101f92c,2,embedded_text,first,teaching,teaching,lecture,تحليل وتصميم نظم المعلومات,,د شيماء هجرس,,
+3068c23fe101f92c,1,embedded_text,first,teaching,teaching,section,تحليل وتصميم نظم المعلومات,,م مروة,,
+3068c23fe101f92c,2,embedded_text,first,teaching,teaching,section,تحليل وتصميم نظم المعلومات,,م مروة,,
+3068c23fe101f92c,1,embedded_text,first,teaching,teaching,lecture,تعلم اآللة,,د أحمد سليم,,
+3068c23fe101f92c,2,embedded_text,first,teaching,teaching,lecture,تعلم اآللة,,د أحمد سليم,,
+3068c23fe101f92c,1,embedded_text,first,teaching,teaching,section,تعلم اآللة,,م أحمد إبراهيم,,
+3068c23fe101f92c,2,embedded_text,first,teaching,teaching,section,تعلم اآللة,,م أحمد إبراهيم,,
+3068c23fe101f92c,1,embedded_text,first,teaching,teaching,section,معالجة وتحليل البيانات,,,,
+3068c23fe101f92c,2,embedded_text,first,teaching,teaching,section,معالجة وتحليل البيانات,,,,
+3068c23fe101f92c,1,embedded_text,first,teaching,teaching,lecture,معالجة وتحليل البيانات,,أ.م.د أمنية الرببري,,
+3068c23fe101f92c,2,embedded_text,first,teaching,teaching,lecture,معالجة وتحليل البيانات,,أ.م.د أمنية الرببري,,
+3068c23fe101f92c,1,embedded_text,first,teaching,teaching,lecture,نظم إدارة قواعد البيانات,,د شيماء هجرس,,
+3068c23fe101f92c,2,embedded_text,first,teaching,teaching,lecture,نظم إدارة قواعد البيانات,,د شيماء هجرس,,
+3068c23fe101f92c,1,embedded_text,first,teaching,teaching,section,نظم إدارة قواعد البيانات,,م.م آية سامي,,
+3068c23fe101f92c,2,embedded_text,first,teaching,teaching,section,نظم إدارة قواعد البيانات,,م.م آية سامي,,
+3068c23fe101f92c,1,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+3068c23fe101f92c,2,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+3068c23fe101f92c,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+3068c23fe101f92c,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+3068c23fe101f92c,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+3068c23fe101f92c,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,teaching,lecture,إشارات ونظم,,أ.م.د عايدة نصر,,
+4cd89d4ae9db5df1,2,embedded_text,first,teaching,teaching,lecture,إشارات ونظم,,أ.م.د عايدة نصر,,
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,teaching,section,إشارات ونظم,,م روان الصواف,,
+4cd89d4ae9db5df1,2,embedded_text,first,teaching,teaching,section,إشارات ونظم,,م روان الصواف,,
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,teaching,lecture,التعرف على الأنماط,,د مريان وجدي,,
+4cd89d4ae9db5df1,2,embedded_text,first,teaching,teaching,lecture,التعرف على الأنماط,,د مريان وجدي,,
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,teaching,section,التعرف على الأنماط,,م آالء أمري,,
+4cd89d4ae9db5df1,2,embedded_text,first,teaching,teaching,section,التعرف على الأنماط,,م آالء أمري,,
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,teaching,lecture,الذكاء الاصطناعي,,د أحمد سليم,,
+4cd89d4ae9db5df1,2,embedded_text,first,teaching,teaching,lecture,الذكاء الاصطناعي,,د أحمد سليم,,
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,teaching,section,الذكاء الاصطناعي,,م نجوى محمد,,
+4cd89d4ae9db5df1,2,embedded_text,first,teaching,teaching,section,الذكاء الاصطناعي,,م نجوى محمد,,
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,teaching,section,الرسم بالحاسب,,,,
+4cd89d4ae9db5df1,2,embedded_text,first,teaching,teaching,section,الرسم بالحاسب,,,,
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,teaching,lecture,الرسم بالحاسب,,د مروة سالمة,,
+4cd89d4ae9db5df1,2,embedded_text,first,teaching,teaching,lecture,الرسم بالحاسب,,د مروة سالمة,,
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,teaching,lecture,المعالجات الدقيقة,,د أروى أبو الوفا,,
+4cd89d4ae9db5df1,2,embedded_text,first,teaching,teaching,lecture,المعالجات الدقيقة,,د أروى أبو الوفا,,
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,teaching,section,المعالجات الدقيقة,,م أحمد عصام,,
+4cd89d4ae9db5df1,2,embedded_text,first,teaching,teaching,section,المعالجات الدقيقة,,م أحمد عصام,,
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,teaching,lecture,نظم تشغيل الشبكات,,د مروة سالمة,,
+4cd89d4ae9db5df1,2,embedded_text,first,teaching,teaching,lecture,نظم تشغيل الشبكات,,د مروة سالمة,,
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,teaching,section,نظم تشغيل الشبكات,,م سارة محمد,,
+4cd89d4ae9db5df1,2,embedded_text,first,teaching,teaching,section,نظم تشغيل الشبكات,,م سارة محمد,,
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+4cd89d4ae9db5df1,2,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+4cd89d4ae9db5df1,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+4cd89d4ae9db5df1,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,section,بحوث العمليات,,,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,section,بحوث العمليات,,,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,lecture,بحوث العمليات,,أ.د نانيس الحفناوي,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,lecture,بحوث العمليات,,أ.د نانيس الحفناوي,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,section,برمجة شيئية,,,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,section,برمجة شيئية,,,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,lecture,برمجة شيئية,,د هناء عيىس,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,lecture,برمجة شيئية,,د هناء عيىس,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,section,برمجة شيئية,,م.م صالح محمد,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,section,برمجة شيئية,,م.م صالح محمد,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,section,تصميم المنطقي,,,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,section,تصميم المنطقي,,,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,lecture,تصميم المنطقي,,أ.م.د عايدة نصر,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,lecture,تصميم المنطقي,,أ.م.د عايدة نصر,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,section,تصميم المنطقي,,م سهيلة خلف,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,section,تصميم المنطقي,,م سهيلة خلف,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,lecture,رياضيات (3),,أ.م.د أسامة غنيم,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,lecture,رياضيات (3),,أ.م.د أسامة غنيم,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,section,رياضيات (3),,م زينب السيد,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,section,رياضيات (3),,م زينب السيد,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,section,رياضيات (3),,م سارة محمد,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,section,رياضيات (3),,م سارة محمد,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,lecture,مقدمة في هندسة الربمجيات,,د أروى أبو الوفا,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,lecture,مقدمة في هندسة الربمجيات,,د أروى أبو الوفا,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,section,مقدمة في هندسة الربمجيات,,م أحمد عصام,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,section,مقدمة في هندسة الربمجيات,,م أحمد عصام,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,lecture,هياكل بيانات,,د مصطفى العشري,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,lecture,هياكل بيانات,,د مصطفى العشري,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,section,هياكل بيانات,,م مريم,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,section,هياكل بيانات,,م مريم,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,teaching,section,هياكل بيانات,,م.م آية سامي,,
+a1baea6f16c4062e,2,embedded_text,first,teaching,teaching,section,هياكل بيانات,,م.م آية سامي,,
+a1baea6f16c4062e,1,embedded_text,first,teaching,location,lecture_hall,,,,,المركزي السفلي
+a1baea6f16c4062e,1,embedded_text,first,teaching,location,lecture_hall,,,,,المركزي العلوي
+a1baea6f16c4062e,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+a1baea6f16c4062e,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+a1baea6f16c4062e,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+a1baea6f16c4062e,2,embedded_text,first,teaching,location,lecture_hall,,,,,المركزي السفلي
+a1baea6f16c4062e,2,embedded_text,first,teaching,location,lecture_hall,,,,,المركزي العلوي
+a1baea6f16c4062e,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+a1baea6f16c4062e,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+a1baea6f16c4062e,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+ef96918bff940a03,1,embedded_text,first,teaching,teaching,lecture,إنرتنت الأشياء,,د أروى أبو الوفا,,
+ef96918bff940a03,2,embedded_text,first,teaching,teaching,lecture,إنرتنت الأشياء,,د أروى أبو الوفا,,
+ef96918bff940a03,1,embedded_text,first,teaching,teaching,section,إنرتنت الأشياء,,م إسراء إيهاب,,
+ef96918bff940a03,2,embedded_text,first,teaching,teaching,section,إنرتنت الأشياء,,م إسراء إيهاب,,
+ef96918bff940a03,1,embedded_text,first,teaching,teaching,lecture,حل المشاكل واتخاذ القرارات,,د مصطفى العشري,,
+ef96918bff940a03,2,embedded_text,first,teaching,teaching,lecture,حل المشاكل واتخاذ القرارات,,د مصطفى العشري,,
+ef96918bff940a03,1,embedded_text,first,teaching,teaching,section,حل المشاكل واتخاذ القرارات,,م أحمد إبراهيم,,
+ef96918bff940a03,2,embedded_text,first,teaching,teaching,section,حل المشاكل واتخاذ القرارات,,م أحمد إبراهيم,,
+ef96918bff940a03,1,embedded_text,first,teaching,teaching,lecture,علوم البيانات,,د أحمد سليم,,
+ef96918bff940a03,2,embedded_text,first,teaching,teaching,lecture,علوم البيانات,,د أحمد سليم,,
+ef96918bff940a03,1,embedded_text,first,teaching,teaching,section,علوم البيانات,,م رحمة أسامة,,
+ef96918bff940a03,2,embedded_text,first,teaching,teaching,section,علوم البيانات,,م رحمة أسامة,,
+ef96918bff940a03,1,embedded_text,first,teaching,teaching,section,علوم البيانات,,م نجوى محمد,,
+ef96918bff940a03,2,embedded_text,first,teaching,teaching,section,علوم البيانات,,م نجوى محمد,,
+ef96918bff940a03,1,embedded_text,first,teaching,teaching,lecture,موضوعات مختارة في الذكاء الاصطناعي,,د وليد عبد الخالق,,
+ef96918bff940a03,2,embedded_text,first,teaching,teaching,lecture,موضوعات مختارة في الذكاء الاصطناعي,,د وليد عبد الخالق,,
+ef96918bff940a03,1,embedded_text,first,teaching,teaching,section,موضوعات مختارة في الذكاء الاصطناعي,,م رحمة أسامة,,
+ef96918bff940a03,2,embedded_text,first,teaching,teaching,section,موضوعات مختارة في الذكاء الاصطناعي,,م رحمة أسامة,,
+ef96918bff940a03,1,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+ef96918bff940a03,1,embedded_text,first,teaching,location,laboratory,,,,,معمل 2
+ef96918bff940a03,2,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+ef96918bff940a03,2,embedded_text,first,teaching,location,laboratory,,,,,معمل 2
+ef96918bff940a03,1,embedded_text,first,teaching,location,lecture_hall,,,,,المركزي العلوي
+ef96918bff940a03,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+ef96918bff940a03,2,embedded_text,first,teaching,location,lecture_hall,,,,,المركزي العلوي
+d23086a196114c1c,1,embedded_text,first,teaching,teaching,lecture,التنقيب في البيانات,,د شيماء هجرس,,
+d23086a196114c1c,2,embedded_text,first,teaching,teaching,lecture,التنقيب في البيانات,,د شيماء هجرس,,
+d23086a196114c1c,1,embedded_text,first,teaching,teaching,section,التنقيب في البيانات,,م مروة,,
+d23086a196114c1c,2,embedded_text,first,teaching,teaching,section,التنقيب في البيانات,,م مروة,,
+d23086a196114c1c,1,embedded_text,first,teaching,teaching,lecture,حل المشاكل واتخاذ القرارات,,د مصطفى العشري,,
+d23086a196114c1c,2,embedded_text,first,teaching,teaching,lecture,حل المشاكل واتخاذ القرارات,,د مصطفى العشري,,
+d23086a196114c1c,1,embedded_text,first,teaching,teaching,section,حل المشاكل واتخاذ القرارات,,م أحمد إبراهيم,,
+d23086a196114c1c,2,embedded_text,first,teaching,teaching,section,حل المشاكل واتخاذ القرارات,,م أحمد إبراهيم,,
+d23086a196114c1c,1,embedded_text,first,teaching,teaching,section,حل المشاكل واتخاذ القرارات,,م إسراء إيهاب,,
+d23086a196114c1c,2,embedded_text,first,teaching,teaching,section,حل المشاكل واتخاذ القرارات,,م إسراء إيهاب,,
+d23086a196114c1c,1,embedded_text,first,teaching,teaching,lecture,ضمان جودة نظم المعلومات,,د إبراهيم جاد,,
+d23086a196114c1c,2,embedded_text,first,teaching,teaching,lecture,ضمان جودة نظم المعلومات,,د إبراهيم جاد,,
+d23086a196114c1c,1,embedded_text,first,teaching,teaching,section,ضمان جودة نظم المعلومات,,م.م إيمان السيد,,
+d23086a196114c1c,2,embedded_text,first,teaching,teaching,section,ضمان جودة نظم المعلومات,,م.م إيمان السيد,,
+d23086a196114c1c,1,embedded_text,first,teaching,teaching,lecture,علوم البيانات,,د أحمد سليم,,
+d23086a196114c1c,2,embedded_text,first,teaching,teaching,lecture,علوم البيانات,,د أحمد سليم,,
+d23086a196114c1c,1,embedded_text,first,teaching,teaching,section,علوم البيانات,,م رحمة أسامة,,
+d23086a196114c1c,2,embedded_text,first,teaching,teaching,section,علوم البيانات,,م رحمة أسامة,,
+d23086a196114c1c,1,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+d23086a196114c1c,2,embedded_text,first,teaching,location,laboratory,,,,,معمل 1
+d23086a196114c1c,1,embedded_text,first,teaching,location,lecture_hall,,,,,المركزي العلوي
+d23086a196114c1c,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+d23086a196114c1c,2,embedded_text,first,teaching,location,lecture_hall,,,,,المركزي العلوي
+d23086a196114c1c,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+9f0bc2bffcf43b90,1,embedded_text,first,teaching,teaching,lecture,أنظمة الروبوت,,أ.م.د إيمان البقري,,
+9f0bc2bffcf43b90,2,embedded_text,first,teaching,teaching,lecture,أنظمة الروبوت,,أ.م.د إيمان البقري,,
+9f0bc2bffcf43b90,1,embedded_text,first,teaching,teaching,section,أنظمة الروبوت,,م زينب السيد,,
+9f0bc2bffcf43b90,2,embedded_text,first,teaching,teaching,section,أنظمة الروبوت,,م زينب السيد,,
+9f0bc2bffcf43b90,1,embedded_text,first,teaching,teaching,lecture,إنرتنت الأشياء,,د أروى أبو الوفا,,
+9f0bc2bffcf43b90,2,embedded_text,first,teaching,teaching,lecture,إنرتنت الأشياء,,د أروى أبو الوفا,,
+9f0bc2bffcf43b90,1,embedded_text,first,teaching,teaching,section,إنرتنت الأشياء,,م إسراء إيهاب,,
+9f0bc2bffcf43b90,2,embedded_text,first,teaching,teaching,section,إنرتنت الأشياء,,م إسراء إيهاب,,
+9f0bc2bffcf43b90,1,embedded_text,first,teaching,teaching,section,تأمني الشبكات,,م مايا رامي,,
+9f0bc2bffcf43b90,2,embedded_text,first,teaching,teaching,section,تأمني الشبكات,,م مايا رامي,,
+9f0bc2bffcf43b90,1,embedded_text,first,teaching,teaching,lecture,تأمني شبكات الحاسبات والمعلومات,,د مروة سالمة,,
+9f0bc2bffcf43b90,2,embedded_text,first,teaching,teaching,lecture,تأمني شبكات الحاسبات والمعلومات,,د مروة سالمة,,
+9f0bc2bffcf43b90,1,embedded_text,first,teaching,teaching,lecture,تصور اآللة,,د مريان وجدي,,
+9f0bc2bffcf43b90,2,embedded_text,first,teaching,teaching,lecture,تصور اآللة,,د مريان وجدي,,
+9f0bc2bffcf43b90,1,embedded_text,first,teaching,teaching,section,تصور اآللة,,م سهيلة خلف,,
+9f0bc2bffcf43b90,2,embedded_text,first,teaching,teaching,section,تصور اآللة,,م سهيلة خلف,,
+9f0bc2bffcf43b90,1,embedded_text,first,teaching,location,laboratory,,,,,معمل 2
+9f0bc2bffcf43b90,2,embedded_text,first,teaching,location,laboratory,,,,,معمل 2
+9f0bc2bffcf43b90,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+9f0bc2bffcf43b90,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+9f0bc2bffcf43b90,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+e42f19e5656c037c,1,embedded_text,first,exams,assessment_date,,,,,2025-12-14,
+e42f19e5656c037c,2,embedded_text,first,exams,assessment_date,,,,,2025-12-14,
+e42f19e5656c037c,3,embedded_text,first,exams,assessment_date,,,,,2025-12-15,
+e42f19e5656c037c,4,embedded_text,first,exams,assessment_date,,,,,2025-12-15,
+e42f19e5656c037c,5,embedded_text,first,exams,assessment_date,,,,,2025-12-15,
+e42f19e5656c037c,6,embedded_text,first,exams,assessment_date,,,,,2025-12-15,
+e42f19e5656c037c,7,embedded_text,first,exams,assessment_date,,,,,2025-12-15,
+e42f19e5656c037c,8,embedded_text,first,exams,assessment_date,,,,,2025-12-16,
+e42f19e5656c037c,9,embedded_text,first,exams,assessment_date,,,,,2025-12-16,
+e42f19e5656c037c,10,embedded_text,first,exams,assessment_date,,,,,2025-12-17,
+e42f19e5656c037c,11,embedded_text,first,exams,assessment_date,,,,,2025-12-17,
+e42f19e5656c037c,12,embedded_text,first,exams,assessment_date,,,,,2025-12-17,
+e42f19e5656c037c,13,embedded_text,first,exams,assessment_date,,,,,2025-12-17,
+e42f19e5656c037c,14,embedded_text,first,exams,assessment_date,,,,,2025-12-17,
+e42f19e5656c037c,15,embedded_text,first,exams,assessment_date,,,,,2025-12-17,
+e42f19e5656c037c,16,embedded_text,first,exams,assessment_date,,,,,2025-12-18,
+e42f19e5656c037c,17,embedded_text,first,exams,assessment_date,,,,,2025-12-18,
+e42f19e5656c037c,1,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,1,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,1,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,1,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,1,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,1,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,10,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,10,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,10,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,10,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,10,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,10,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,11,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,11,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,11,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,11,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,11,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,11,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,12,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,12,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,12,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,12,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,12,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,12,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,13,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,13,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,13,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,13,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,13,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,13,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,14,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,14,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,14,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,14,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,14,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,14,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,15,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,15,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,15,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,15,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,15,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,15,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,16,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,16,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,16,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,16,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,16,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,16,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,17,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,17,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,17,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,17,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,17,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,17,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,2,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,2,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,2,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,2,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,2,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,2,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,3,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,3,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,3,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,3,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,3,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,3,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,4,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,4,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,4,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,4,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,4,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,4,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,5,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,5,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,5,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,5,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,5,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,5,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,6,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,6,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,6,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,6,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,6,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,6,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,7,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,7,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,7,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,7,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,7,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,7,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,8,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,8,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,8,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,8,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,8,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,8,embedded_text,first,exams,location,laboratory,,,,,معمل H
+e42f19e5656c037c,9,embedded_text,first,exams,location,laboratory,,,,,معمل C
+e42f19e5656c037c,9,embedded_text,first,exams,location,laboratory,,,,,معمل D
+e42f19e5656c037c,9,embedded_text,first,exams,location,laboratory,,,,,معمل E
+e42f19e5656c037c,9,embedded_text,first,exams,location,laboratory,,,,,معمل F
+e42f19e5656c037c,9,embedded_text,first,exams,location,laboratory,,,,,معمل G
+e42f19e5656c037c,9,embedded_text,first,exams,location,laboratory,,,,,معمل H
+01367b220b851ad3,1,embedded_text,first,teaching,location,laboratory,,,,,معمل C
+01367b220b851ad3,2,embedded_text,first,teaching,location,laboratory,,,,,معمل C
+01367b220b851ad3,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+01367b220b851ad3,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+01367b220b851ad3,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+01367b220b851ad3,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+01367b220b851ad3,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+01367b220b851ad3,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+d97a89f959976246,1,embedded_text,first,teaching,location,laboratory,,,,,معمل C
+d97a89f959976246,1,embedded_text,first,teaching,location,laboratory,,,,,معمل D
+d97a89f959976246,1,embedded_text,first,teaching,location,laboratory,,,,,معمل E
+d97a89f959976246,1,embedded_text,first,teaching,location,laboratory,,,,,معمل G
+d97a89f959976246,2,embedded_text,first,teaching,location,laboratory,,,,,معمل C
+d97a89f959976246,2,embedded_text,first,teaching,location,laboratory,,,,,معمل D
+d97a89f959976246,2,embedded_text,first,teaching,location,laboratory,,,,,معمل E
+d97a89f959976246,2,embedded_text,first,teaching,location,laboratory,,,,,معمل G
+d97a89f959976246,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+d97a89f959976246,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+d97a89f959976246,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+d97a89f959976246,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 1
+d97a89f959976246,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+d97a89f959976246,2,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 3
+cbb795ba91b4b119,1,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+cbb795ba91b4b119,3,embedded_text,first,teaching,location,lecture_hall,,,,,مدرج 2
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,أمن وإدارة مخاطر نظم المعلومات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,إحصاء واحتمالات (2),,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,إدارة مشاريع نظم المعلومات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,إدارة ونمذجة البيانات الكبيرة,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,احصاء واحتمالات (1),,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,اداره ومعالجه الملفات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,اساسيات تكنولوجيا المعلومات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,اساسيات علوم حاسب,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,اشارات ونظم,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,اكتشاف المعرفة,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,الأمن السيبراني,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,الاخالق والمهنيه,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,التعرف على الأنماط,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,التنقيب في الوسائط المتعددة,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,الحوسبة السحابية,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,الذكاء الاصطناعى,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,الكترونيات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,المتحكمات الدقيقة,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,المترجمات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,المعلومات وضغط البيانات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,الواقع الأفتراضي,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,الوسائط المتعدده الرقميه,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,بحوث العمليات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,برمجه هيكليه,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,برمجيات مفتوحه المصدر it,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,بنية الحاسبات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,تأمين شبكات الحاسبات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,تحليل البيانات الكبيرة,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,تحليل وتصميم الخوارزميات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,تراسل البيانات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,تراكيب محدده,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,تصميم منطقى,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,تفاعل الإنسان مع الحاسب,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,تكنولوجيا الإتصالات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,تكنولوجيا الويب,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,تنظيم وبنيه الحاسب,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,رياضيات (1),,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,رياضيات (3),,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,رياضيات متقطعه,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,شبكات الحوسبة السحابية,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,ضمان جودة نظم المعلومات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,كتابه تقارير,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,لغه انجليزيه1,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,معالجة الإشارات الرقمية,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,معالجة الصور,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,مفاهيم لغات الحاسب,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,مقدمه في نظم قواعد البيانات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,موضوعات مختارة في قواعد البيانات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,موضوعات مختارة في هندسة البيانات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,موضوعات مختاره فى الانسانيات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,موضوعات مختاره فى تكنولوجيا المعلومات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,موضوعات مختاره فى نظم المعلومات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,نظرية الحاسبات,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,نظم التشغيل المتقدمه,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,نظم تشغيل متقدم,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,هندسة البرمجيات المتقدمة,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,هندسة البرمجيات متقدم,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,هياكل البيانات متقدم,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment,,هيكليات خدمية التوجه,,,,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment_date,,,,,2026-08-24,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment_date,,,,,2026-08-25,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment_date,,,,,2026-08-26,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment_date,,,,,2026-08-29,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment_date,,,,,2026-08-30,
+6a9a4fac0f6e89be,1,embedded_text,summer,exams,assessment_date,,,,,2026-08-31,

@@ -2,6 +2,8 @@
 
 import json
 import socket
+import subprocess
+import sys
 import tempfile
 import threading
 import time
@@ -134,6 +136,30 @@ class ApplicationTests(unittest.TestCase):
         self.assertTrue(self.request(base)["stale"])
         self.request("/jobs/export", {"revision": redone["revision"], "result_id": redone["id"],
                                       "format": "pdf"}, status=409)
+
+    def test_cli_workspace_import_is_atomic_and_preserves_existing_data(self):
+        folder = Path(__file__).resolve().parents[1] / "examples/tanta-demo/workspaces/first"
+        setup = json.loads((folder / "setup.json").read_text(encoding="utf-8"))
+        csv = (folder / "students-year-1.csv").read_text(encoding="utf-8")
+        payload = {"revision": 0, "setup": setup, "registration_csv": {"1": csv, "4": "courses\nUNKNOWN\n"}}
+        failure = self.request("/workspace/import", payload, status=400)
+        self.assertIn("Year 4, CSV row 2", failure["detail"])
+        self.assertEqual(self.request("/state")["students"], [])
+        self.assertEqual(self.request("/state")["setup"]["courses"], [])
+
+        command = [sys.executable, "-m", "timetabling.cli", "--url", self.base.removesuffix("/api"),
+                   "load-workspace", str(folder)]
+        completed = subprocess.run(command, capture_output=True, text=True, timeout=10)
+        self.assertEqual(completed.returncode, 0, completed.stderr)
+        self.assertEqual(len(json.loads(completed.stdout)["students"]), 48)
+        repeated = subprocess.run(command, capture_output=True, text=True, timeout=10)
+        self.assertEqual(repeated.returncode, 1)
+        self.assertEqual(json.loads(repeated.stderr)["http_status"], 409)
+        current = self.request("/state")
+        self.assertEqual(len(current["students"]), 48)
+        current["setup"]["courses"].append({"name": "Additional course"})
+        updated = self.request("/setup", {"revision": current["revision"], "setup": current["setup"]}, method="PUT")
+        self.assertEqual(updated["setup"]["courses"][-1]["id"], "C013")
 
     def test_running_job_is_interrupted_when_server_restarts(self):
         self.server.should_exit = True

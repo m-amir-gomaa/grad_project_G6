@@ -1,0 +1,1049 @@
+{
+  "title": "مثال غير رسمي مستند إلى جداول منشورة",
+  "courses": [
+    {
+      "id": "C001",
+      "name": "رياضيات (1)",
+      "components": [
+        {
+          "id": "C001-lecture",
+          "kind": "lecture",
+          "duration": 120,
+          "frequency": 1,
+          "professor_ids": [
+            "p01"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": null
+        },
+        {
+          "id": "C001-midterm",
+          "kind": "midterm",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p01"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": "first-exam"
+        },
+        {
+          "id": "C001-section",
+          "kind": "section",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p01"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "even",
+          "window_id": null
+        }
+      ]
+    },
+    {
+      "id": "C002",
+      "name": "لغة إنجليزية (1)",
+      "components": [
+        {
+          "id": "C002-lecture",
+          "kind": "lecture",
+          "duration": 120,
+          "frequency": 1,
+          "professor_ids": [
+            "p06"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": null
+        },
+        {
+          "id": "C002-midterm",
+          "kind": "midterm",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p06"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": "first-exam"
+        }
+      ]
+    },
+    {
+      "id": "C003",
+      "name": "رياضيات متقطعة",
+      "components": [
+        {
+          "id": "C003-lecture",
+          "kind": "lecture",
+          "duration": 120,
+          "frequency": 1,
+          "professor_ids": [
+            "p04"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": null
+        },
+        {
+          "id": "C003-midterm",
+          "kind": "midterm",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p04"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": "first-exam"
+        },
+        {
+          "id": "C003-lab",
+          "kind": "lab",
+          "duration": 75,
+          "frequency": 1,
+          "professor_ids": [
+            "p04"
+          ],
+          "room_kind": "lab",
+          "week_pattern": "even",
+          "window_id": null
+        }
+      ]
+    },
+    {
+      "id": "C004",
+      "name": "هياكل البيانات",
+      "components": [
+        {
+          "id": "C004-lecture",
+          "kind": "lecture",
+          "duration": 120,
+          "frequency": 1,
+          "professor_ids": [
+            "p04"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": null
+        },
+        {
+          "id": "C004-midterm",
+          "kind": "midterm",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p04"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": "first-exam"
+        },
+        {
+          "id": "C004-lab",
+          "kind": "lab",
+          "duration": 75,
+          "frequency": 1,
+          "professor_ids": [
+            "p04"
+          ],
+          "room_kind": "lab",
+          "week_pattern": "odd",
+          "window_id": null
+        }
+      ]
+    },
+    {
+      "id": "C005",
+      "name": "برمجة شيئية",
+      "components": [
+        {
+          "id": "C005-lecture",
+          "kind": "lecture",
+          "duration": 120,
+          "frequency": 1,
+          "professor_ids": [
+            "p05"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": null
+        },
+        {
+          "id": "C005-midterm",
+          "kind": "midterm",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p05"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": "first-exam"
+        },
+        {
+          "id": "C005-section",
+          "kind": "section",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p05"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "even",
+          "window_id": null
+        }
+      ]
+    },
+    {
+      "id": "C006",
+      "name": "مقدمة في هندسة البرمجيات",
+      "components": [
+        {
+          "id": "C006-lecture",
+          "kind": "lecture",
+          "duration": 120,
+          "frequency": 1,
+          "professor_ids": [
+            "p03"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": null
+        },
+        {
+          "id": "C006-midterm",
+          "kind": "midterm",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p03"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": "first-exam"
+        }
+      ]
+    },
+    {
+      "id": "C007",
+      "name": "الذكاء الاصطناعي",
+      "components": [
+        {
+          "id": "C007-lecture",
+          "kind": "lecture",
+          "duration": 120,
+          "frequency": 1,
+          "professor_ids": [
+            "p02"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": null
+        },
+        {
+          "id": "C007-midterm",
+          "kind": "midterm",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p02"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": "first-exam"
+        },
+        {
+          "id": "C007-lab",
+          "kind": "lab",
+          "duration": 75,
+          "frequency": 1,
+          "professor_ids": [
+            "p02"
+          ],
+          "room_kind": "lab",
+          "week_pattern": "even",
+          "window_id": null
+        }
+      ]
+    },
+    {
+      "id": "C008",
+      "name": "تفاعل الإنسان مع الحاسب",
+      "components": [
+        {
+          "id": "C008-lecture",
+          "kind": "lecture",
+          "duration": 120,
+          "frequency": 1,
+          "professor_ids": [
+            "p07"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": null
+        },
+        {
+          "id": "C008-midterm",
+          "kind": "midterm",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p07"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": "first-exam"
+        },
+        {
+          "id": "C008-section",
+          "kind": "section",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p07"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "odd",
+          "window_id": null
+        }
+      ]
+    },
+    {
+      "id": "C009",
+      "name": "أمن الحاسب",
+      "components": [
+        {
+          "id": "C009-lecture",
+          "kind": "lecture",
+          "duration": 120,
+          "frequency": 1,
+          "professor_ids": [
+            "p04"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": null
+        },
+        {
+          "id": "C009-midterm",
+          "kind": "midterm",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p04"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": "first-exam"
+        }
+      ]
+    },
+    {
+      "id": "C010",
+      "name": "إنترنت الأشياء",
+      "components": [
+        {
+          "id": "C010-lecture",
+          "kind": "lecture",
+          "duration": 120,
+          "frequency": 1,
+          "professor_ids": [
+            "p03"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": null
+        },
+        {
+          "id": "C010-midterm",
+          "kind": "midterm",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p03"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": "first-exam"
+        },
+        {
+          "id": "C010-lab",
+          "kind": "lab",
+          "duration": 75,
+          "frequency": 1,
+          "professor_ids": [
+            "p03"
+          ],
+          "room_kind": "lab",
+          "week_pattern": "odd",
+          "window_id": null
+        }
+      ]
+    },
+    {
+      "id": "C011",
+      "name": "علوم البيانات",
+      "components": [
+        {
+          "id": "C011-lecture",
+          "kind": "lecture",
+          "duration": 120,
+          "frequency": 1,
+          "professor_ids": [
+            "p02"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": null
+        },
+        {
+          "id": "C011-midterm",
+          "kind": "midterm",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p02"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": "first-exam"
+        },
+        {
+          "id": "C011-section",
+          "kind": "section",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p02"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "even",
+          "window_id": null
+        }
+      ]
+    },
+    {
+      "id": "C012",
+      "name": "حل المشاكل واتخاذ القرارات",
+      "components": [
+        {
+          "id": "C012-lecture",
+          "kind": "lecture",
+          "duration": 120,
+          "frequency": 1,
+          "professor_ids": [
+            "p04"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": null
+        },
+        {
+          "id": "C012-midterm",
+          "kind": "midterm",
+          "duration": 60,
+          "frequency": 1,
+          "professor_ids": [
+            "p04"
+          ],
+          "room_kind": "hall",
+          "week_pattern": "all",
+          "window_id": "first-exam"
+        }
+      ]
+    }
+  ],
+  "professors": [
+    {
+      "id": "p01",
+      "name": "أ.د. نانسي عباس الحفناوي",
+      "availability": [
+        {
+          "weekday": 5,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 0,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 1,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "name": "د. أحمد محمد سليم",
+      "availability": [
+        {
+          "weekday": 5,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 0,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 1,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "p03",
+      "name": "د. أروى عصام أبو الوفا",
+      "availability": [
+        {
+          "weekday": 5,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 0,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 1,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "p04",
+      "name": "د. مصطفى محمد العشري",
+      "availability": [
+        {
+          "weekday": 5,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 0,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 1,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "p05",
+      "name": "د. هناء عبد الهادي عيسى",
+      "availability": [
+        {
+          "weekday": 5,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 0,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 1,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "p06",
+      "name": "د. وليد سمير عطوة",
+      "availability": [
+        {
+          "weekday": 5,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 0,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 1,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "p07",
+      "name": "د. وليد عبد الخالق عليوة",
+      "availability": [
+        {
+          "weekday": 5,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 0,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 1,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "hall-1",
+      "name": "مدرج 1",
+      "kind": "hall",
+      "capacity": 120,
+      "building": "",
+      "floor": "",
+      "availability": [
+        {
+          "weekday": 5,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 0,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 1,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "hall-2",
+      "name": "مدرج 2",
+      "kind": "hall",
+      "capacity": 80,
+      "building": "",
+      "floor": "",
+      "availability": [
+        {
+          "weekday": 5,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 0,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 1,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "hall-3",
+      "name": "مدرج 3",
+      "kind": "hall",
+      "capacity": 64,
+      "building": "",
+      "floor": "",
+      "availability": [
+        {
+          "weekday": 5,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 0,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 1,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "lab-1",
+      "name": "معمل 1",
+      "kind": "lab",
+      "capacity": 10,
+      "building": "",
+      "floor": "",
+      "availability": [
+        {
+          "weekday": 5,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 0,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 1,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "lab-2",
+      "name": "معمل 2",
+      "kind": "lab",
+      "capacity": 9,
+      "building": "",
+      "floor": "",
+      "availability": [
+        {
+          "weekday": 5,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 0,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 1,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "lab-d",
+      "name": "معمل D",
+      "kind": "lab",
+      "capacity": 9,
+      "building": "",
+      "floor": "",
+      "availability": [
+        {
+          "weekday": 5,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 0,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 1,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    }
+  ],
+  "calendars": {
+    "first": {
+      "start_date": "2026-09-26",
+      "end_date": "2026-11-12",
+      "timezone": "Africa/Cairo",
+      "hours": [
+        {
+          "weekday": 5,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 0,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 1,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ],
+      "closed_dates": [],
+      "weeks": [
+        {
+          "monday": "2026-09-28",
+          "number": 1
+        },
+        {
+          "monday": "2026-10-05",
+          "number": 2
+        },
+        {
+          "monday": "2026-10-12",
+          "number": 3
+        },
+        {
+          "monday": "2026-10-19",
+          "number": 4
+        },
+        {
+          "monday": "2026-10-26",
+          "number": 5
+        },
+        {
+          "monday": "2026-11-02",
+          "number": 6
+        }
+      ],
+      "windows": [
+        {
+          "id": "first-exam",
+          "name": "منتصف الفصل",
+          "start_date": "2026-11-07",
+          "end_date": "2026-11-12"
+        }
+      ]
+    },
+    "second": {
+      "start_date": "",
+      "end_date": "",
+      "timezone": "Africa/Cairo",
+      "hours": [],
+      "weeks": [],
+      "closed_dates": [],
+      "windows": []
+    },
+    "summer": {
+      "start_date": "",
+      "end_date": "",
+      "timezone": "Africa/Cairo",
+      "hours": [],
+      "weeks": [],
+      "closed_dates": [],
+      "windows": []
+    }
+  }
+}

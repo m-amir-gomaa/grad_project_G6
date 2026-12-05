@@ -98,6 +98,10 @@ class SetupChange(Revision):
     setup: Setup
 
 
+class WorkspaceImport(SetupChange):
+    registration_csv: dict[Year, Annotated[str, Field(max_length=2_000_000)]] = Field(min_length=1)
+
+
 class StudentChange(Revision):
     year: Year
     courses: list[Key] = Field(min_length=1)

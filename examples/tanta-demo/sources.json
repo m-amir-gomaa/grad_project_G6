@@ -1,0 +1,1516 @@
+{
+  "indexed_on": "2026-12-05",
+  "index_pages": {
+    "https://ci.tanta.edu.eg/stu_study_tables.aspx": 17,
+    "https://ci.tanta.edu.eg/stu-exam-tables.aspx": 50,
+    "https://ci.tanta.edu.eg/stu-study2-tables.aspx": 0,
+    "https://ci.tanta.edu.eg/News_Details.aspx?id=104296": 1,
+    "https://ci.tanta.edu.eg/News_Details.aspx?id=106538": 1,
+    "https://ci.tanta.edu.eg/pdf1-study.aspx": 0,
+    "https://ci.tanta.edu.eg/pdf2-study.aspx": 0,
+    "https://ci.tanta.edu.eg/pdf3-study.aspx": 0,
+    "https://ci.tanta.edu.eg/pdf4-study.aspx": 0,
+    "https://ci.tanta.edu.eg/pdf-study1.aspx": 1,
+    "https://ci.tanta.edu.eg/pdf-study2.aspx": 1
+  },
+  "documents": [
+    {
+      "source_id": "bc2f9f1c07a976e5",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%29%202025-2026%20-%20Level%201%20.pdf",
+      "filename": "جدول امتحانات الميدترم  (لائحة جديدة) 2025-2026 - Level 1 .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "2539370b1bbe17634ac75d4eb9c94fda2bf81df410de3a6b219c981d6d9c9cec",
+      "bytes": 118274
+    },
+    {
+      "source_id": "1987f69fc585af3b",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%29%202025-2026%20-%20Level%201%20AI%20.pdf",
+      "filename": "جدول امتحانات الميدترم  (لائحة جديدة) 2025-2026 - Level 1 AI .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "ae1e227c20e1359df8b697ef8d6e5da5c1e73f22620f780e04804e6480b09578",
+      "bytes": 121054
+    },
+    {
+      "source_id": "a6ed5d52f45cee20",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%29%202025-2026%20-%20Level%202%20.pdf",
+      "filename": "جدول امتحانات الميدترم  (لائحة جديدة) 2025-2026 - Level 2 .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "28372db0f21ea24e1b113c782cae34e18a0cfd15c59475a9bf3bd3f6c21fbd64",
+      "bytes": 138019
+    },
+    {
+      "source_id": "f53c128ef9b183fc",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%29%202025-2026%20-%20Level%202%20AI%20.pdf",
+      "filename": "جدول امتحانات الميدترم  (لائحة جديدة) 2025-2026 - Level 2 AI .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "66fb34c2c2e30af28ff5534703072e18d9975bd32e6da2261cdc9bf5a4d34ea2",
+      "bytes": 134996
+    },
+    {
+      "source_id": "ae3685d20f00e783",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%29%202025-2026%20-%20Level%203%20CS%20%20.pdf",
+      "filename": "جدول امتحانات الميدترم  (لائحة جديدة) 2025-2026 - Level 3 CS  .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "0a21b9d2032809f07b5f63aeb1c28ce8792ff33d1256919e315303010d964de6",
+      "bytes": 132391
+    },
+    {
+      "source_id": "d69959faaccdcd22",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%29%202025-2026%20-%20Level%203%20IS%20.pdf",
+      "filename": "جدول امتحانات الميدترم  (لائحة جديدة) 2025-2026 - Level 3 IS .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 4,
+      "status": "extracted",
+      "sha256": "c721191d43678278284c0ab4876a32f66478b43158b832368b1183b6494c6ee2",
+      "bytes": 132022
+    },
+    {
+      "source_id": "a499ca9c4d8a8935",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%29%202025-2026%20-%20Level%203%20IT%20.pdf",
+      "filename": "جدول امتحانات الميدترم  (لائحة جديدة) 2025-2026 - Level 3 IT .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "c3b9e616f5aa3d235d6aec59f5645157d8eab997a9872545a639bc065d258f98",
+      "bytes": 145018
+    },
+    {
+      "source_id": "7e7462ec74f6b58e",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%20%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%202025-2026.pdf",
+      "filename": "جدول امتحانات الميدترم  لائحة جديدة 2025-2026.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 8,
+      "ocr_pages": 1,
+      "facts": 40,
+      "status": "extracted",
+      "sha256": "6b3c6bc1129a0736ba5f284872043662dbc3ace0fa0473d31a7d2595989271ba",
+      "bytes": 302375
+    },
+    {
+      "source_id": "e30a678ad31c7b9d",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9%29%202025-2026%20%20-%20Level%201%20.pdf",
+      "filename": "جدول امتحانات الميدترم الأول (لائحة قديمة) 2025-2026  - Level 1 .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 5,
+      "status": "extracted",
+      "sha256": "25a5344866a621aec3bcad45454469e7c43b8cc5e1e3917f6dc50d1f97ed304d",
+      "bytes": 138166
+    },
+    {
+      "source_id": "35b1cd47ff74673e",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9%29%202025-2026%20-%20Level%202%20.pdf",
+      "filename": "جدول امتحانات الميدترم الأول (لائحة قديمة) 2025-2026 - Level 2 .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "e02add550d6ec220024f5269bfc56c2a926bd236ad2972567097e2d6e8a49f87",
+      "bytes": 138500
+    },
+    {
+      "source_id": "c791bb7a7f6a706a",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9%29%202025-2026%20-%20Level%203%20CS%20.pdf",
+      "filename": "جدول امتحانات الميدترم الأول (لائحة قديمة) 2025-2026 - Level 3 CS .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 4,
+      "status": "extracted",
+      "sha256": "0cce5894b38d92015c1add583fee4099b0433ad650ff7c8269abe22edaf7c586",
+      "bytes": 130856
+    },
+    {
+      "source_id": "41fae8f7631df689",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9%29%202025-2026%20-%20Level%203%20IS%20.pdf",
+      "filename": "جدول امتحانات الميدترم الأول (لائحة قديمة) 2025-2026 - Level 3 IS .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 3,
+      "status": "extracted",
+      "sha256": "3e4dd627ba17ea82e2c8e6a88e121dc3cab4402e7ea3a5b8d40aa79b1d3e9c02",
+      "bytes": 131349
+    },
+    {
+      "source_id": "fd64c8ebb3eda765",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9%29%202025-2026%20-%20Level%203%20IT%20.pdf",
+      "filename": "جدول امتحانات الميدترم الأول (لائحة قديمة) 2025-2026 - Level 3 IT .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 5,
+      "status": "extracted",
+      "sha256": "7c69c1a23df255d9970e3f097e8db9aa0b5017e1e9f3c82b2ed60232beb4c2e3",
+      "bytes": 144058
+    },
+    {
+      "source_id": "a1036371481a6585",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9%29%202025-2026%20-%20Level%204%20CS%20.pdf",
+      "filename": "جدول امتحانات الميدترم الأول (لائحة قديمة) 2025-2026 - Level 4 CS .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 5,
+      "status": "extracted",
+      "sha256": "88cfaa052d8caf87761d949cd97f03ba5e7885c76d4d71195f9b1f048faf058e",
+      "bytes": 148543
+    },
+    {
+      "source_id": "5afe191b753e8624",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9%29%202025-2026%20-%20Level%204%20IS%20.pdf",
+      "filename": "جدول امتحانات الميدترم الأول (لائحة قديمة) 2025-2026 - Level 4 IS .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 3,
+      "status": "extracted",
+      "sha256": "6eeaee6016602fe43c99b04f2d97feae9e48a457d576ab8f92b60aad284bb713",
+      "bytes": 130971
+    },
+    {
+      "source_id": "aa189aa487e50597",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%28%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9%29%202025-2026%20-%20Level%204%20IT%20.pdf",
+      "filename": "جدول امتحانات الميدترم الأول (لائحة قديمة) 2025-2026 - Level 4 IT .pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 5,
+      "status": "extracted",
+      "sha256": "f4d541784fedeee1a9a89a9351327b0e23305ce686f3492bd30b1712174889d8",
+      "bytes": 152331
+    },
+    {
+      "source_id": "ae1659db6d9586bc",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9%202025-2026.pdf",
+      "filename": "جدول امتحانات الميدترم الأول لائحة قديمة 2025-2026.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "historical_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 8,
+      "ocr_pages": 0,
+      "facts": 36,
+      "status": "extracted",
+      "sha256": "1cee1235997521f328c53df9f4751a7b6a42ce4475dc8692351cd29df6d5307e",
+      "bytes": 331833
+    },
+    {
+      "source_id": "0bc9d674975f0f08",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/%D8%A3%D9%88%D9%84%D9%89%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D9%85%D9%85%D9%8A%D8%B2.pdf",
+      "filename": "أولى برنامج مميز.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "e930188fa40147d224bbe763607c39439f3b1b138fcd8e55a0f0a8b5e23eee99",
+      "bytes": 342199
+    },
+    {
+      "source_id": "2b8df9cef864774b",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/%D8%A3%D9%88%D9%84%D9%89%20%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9.pdf",
+      "filename": "أولى لائحة جديدة.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 9,
+      "status": "extracted",
+      "sha256": "bfb83c3285a1c1109af650b52ce0b2581f3800a66b42889848865c955b3595a0",
+      "bytes": 344087
+    },
+    {
+      "source_id": "b692172a7d38d0fa",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/%D8%A3%D9%88%D9%84%D9%89%20%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9.pdf",
+      "filename": "أولى لائحة قديمة.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 7,
+      "status": "extracted",
+      "sha256": "e8595f0cfddefdc1a88dda0bfcf9ceb95bd938cbcea2d7d0d0353c00827da129",
+      "bytes": 320695
+    },
+    {
+      "source_id": "8fdc9a3e068bea1b",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D9%85%D9%85%D9%8A%D8%B2.pdf",
+      "filename": "ثانية برنامج مميز.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "14d6b1f0f2e9b540a4d9e2f85362936fde05ae33b56e865c22e9714314ddbf2e",
+      "bytes": 340823
+    },
+    {
+      "source_id": "5c44ea50f3c8ddd8",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9.pdf",
+      "filename": "ثانية لائحة جديدة.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 5,
+      "status": "extracted",
+      "sha256": "9f81103e6c4b0e2bfe0daf5004bbbae18499418ee2b472d9164ed240b09377ad",
+      "bytes": 335415
+    },
+    {
+      "source_id": "1906325cafd75733",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9.pdf",
+      "filename": "ثانية لائحة قديمة.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "3f62406180ef7bc170440d9ac479d2f7ea55f7bfd953147657cb51a588e44907",
+      "bytes": 319575
+    },
+    {
+      "source_id": "c8374467ecaad884",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20CS%20%D8%AB%D8%A7%D9%84%D8%AB%D8%A9.pdf",
+      "filename": "لائحة جديدة CS ثالثة.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 3,
+      "status": "extracted",
+      "sha256": "fbc6a2726fd7477582f03de7375a92d7e476f0fa59de7e50403912f1b5cd6bff",
+      "bytes": 303415
+    },
+    {
+      "source_id": "fbe592d8de0b6621",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20IS%20%D8%AB%D8%A7%D9%84%D8%AB%D8%A9.pdf",
+      "filename": "لائحة جديدة IS ثالثة.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 5,
+      "status": "extracted",
+      "sha256": "2d3424c96a1b1cb38654e78d0b92de4f8f9b24d028a89a0ee95abbc588a171ad",
+      "bytes": 293559
+    },
+    {
+      "source_id": "228946560eb55668",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20IT%20%D8%AB%D8%A7%D9%84%D8%AB%D8%A9.pdf",
+      "filename": "لائحة جديدة IT ثالثة.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 4,
+      "status": "extracted",
+      "sha256": "76d4048fcb2583a661324adac04878bc47b61b7f5f59ed98e1734611ce673feb",
+      "bytes": 297655
+    },
+    {
+      "source_id": "ecf2180605ff9818",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9%20CS%20%D8%AB%D8%A7%D9%84%D8%AB%D8%A9.pdf",
+      "filename": "لائحة قديمة CS ثالثة.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 5,
+      "status": "extracted",
+      "sha256": "96c4bad6b36caa74f137673413d50b2de32c51e40e42dcf28405965f40ce7d6f",
+      "bytes": 328151
+    },
+    {
+      "source_id": "20e2f622ca618560",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9%20IS%20%D8%AB%D8%A7%D9%84%D8%AB%D8%A9.pdf",
+      "filename": "لائحة قديمة IS ثالثة.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 7,
+      "status": "extracted",
+      "sha256": "9159af9d5d72ca8880b1d89c84e9c885213879af8920eb06403e63d71a9d28fa",
+      "bytes": 344247
+    },
+    {
+      "source_id": "6dc596ec2a609765",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9%20IT%20%D8%AB%D8%A7%D9%84%D8%AB%D8%A9.pdf",
+      "filename": "لائحة قديمة IT ثالثة.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 7,
+      "status": "extracted",
+      "sha256": "121c622ecee0412fc55da6c4ea456e56c2939cdd486f21f15e8815faa17c6bb6",
+      "bytes": 318103
+    },
+    {
+      "source_id": "d28b90a93d43ebd7",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/CS%20%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9.pdf",
+      "filename": "CS رابعة.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 5,
+      "status": "extracted",
+      "sha256": "84b93f313b28f99e7a9bd55ad512efbeb9435f107528cb6e44e06d2626c70507",
+      "bytes": 312279
+    },
+    {
+      "source_id": "a978321304b791b9",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/IS%20%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9.pdf",
+      "filename": "IS رابعة.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "003bcf61455278473050e8beea44b7d13e832f4fd9b873365e3eeeb620562902",
+      "bytes": 314167
+    },
+    {
+      "source_id": "ac9a2ed115e9819b",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/1st_term_exam_tables/IT%20%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9.pdf",
+      "filename": "IT رابعة.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 3,
+      "status": "extracted",
+      "sha256": "d86932dcd8be0ea775f1a0d07c0ec0850fa08fb6b41601e7523cb3afeec5dd3a",
+      "bytes": 310263
+    },
+    {
+      "source_id": "34fb3081d411962f",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_mid_term/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%8A%D8%AF%D8%AA%D8%B1%D9%85%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%202025-2026%20%20%D8%AA%D8%B9%D8%AF%D9%8A%D9%84.pdf",
+      "filename": "جدول امتحانات الميدترم الثاني 2025-2026  تعديل.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 10,
+      "ocr_pages": 0,
+      "facts": 55,
+      "status": "extracted",
+      "sha256": "20c57e94336bb1817cccbda5e835377c360633d4a48b45184e260bfc047c6bd7",
+      "bytes": 402642
+    },
+    {
+      "source_id": "b4944e756b43920c",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_mid_term/sem2mid2526_level1.pdf",
+      "filename": "sem2mid2526_level1.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 7,
+      "status": "extracted",
+      "sha256": "5353728df341e057068c0e5847eaa2e1be8356b033b006a33940c52b9724379e",
+      "bytes": 184506
+    },
+    {
+      "source_id": "5e7815228d081eee",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_mid_term/sem2mid2526_level1ai.pdf",
+      "filename": "sem2mid2526_level1ai.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "54b96b461488fb343634e4e0d98b940c65cc4e59859b6c4050c339b73db2700a",
+      "bytes": 183340
+    },
+    {
+      "source_id": "fb485b89c970c8f7",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_mid_term/sem2mid2526_level2.pdf",
+      "filename": "sem2mid2526_level2.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "7b03e07963ec70b18544728c8cfe5c098384f39d0eb2e935c63ac09897222e25",
+      "bytes": 183054
+    },
+    {
+      "source_id": "5a3dd3d6521526e1",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_mid_term/sem2mid2526_level2ai.pdf",
+      "filename": "sem2mid2526_level2ai.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "f6b3ed3d6925b5c1bf23aa3c466b2d4a7d965d52eee5413fe16f0dde2762c791",
+      "bytes": 183623
+    },
+    {
+      "source_id": "3a8ccd93b721d4a0",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_mid_term/sem2mid2526_level3cs.pdf",
+      "filename": "sem2mid2526_level3cs.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 5,
+      "status": "extracted",
+      "sha256": "3c2413e39ea3aa6e1c2b355187f2f04cc38b0c8e499a48148b23ec24d2767ca9",
+      "bytes": 250843
+    },
+    {
+      "source_id": "541ed2757c6a3211",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_mid_term/sem2mid2526_level3is.pdf",
+      "filename": "sem2mid2526_level3is.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "304f990b6ad481f8ab7522e734c82b362c909009a4418c0143c3e2efee87af25",
+      "bytes": 212057
+    },
+    {
+      "source_id": "394f155db7845551",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_mid_term/sem2mid2526_level3it.pdf",
+      "filename": "sem2mid2526_level3it.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 4,
+      "status": "extracted",
+      "sha256": "9059bc4619beaf33fe9071b1d7a986b9e9d4ea3e728086d4e26551cabce23fc0",
+      "bytes": 184129
+    },
+    {
+      "source_id": "d032516335e5ee71",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_mid_term/sem2mid2526_level4cs.pdf",
+      "filename": "sem2mid2526_level4cs.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 5,
+      "status": "extracted",
+      "sha256": "8f6f4def1b09f9a4e9f7faa36a521e043b2b5146358454e77ac0c4682cbc0b9d",
+      "bytes": 211226
+    },
+    {
+      "source_id": "7605c0f38223c8cb",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_mid_term/sem2mid2526_level4is.pdf",
+      "filename": "sem2mid2526_level4is.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 5,
+      "status": "extracted",
+      "sha256": "ee8ef376f6295046a252a7d78d130fea17939e8a6b46a47ae8ecf5af28993719",
+      "bytes": 182489
+    },
+    {
+      "source_id": "cabc4602e2392fcc",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_mid_term/sem2mid2526_level4it.pdf",
+      "filename": "sem2mid2526_level4it.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 5,
+      "status": "extracted",
+      "sha256": "9656ac10fcf58debfe540cb9a9d724be3434e87c1966dec8131debc611f75cf0",
+      "bytes": 182352
+    },
+    {
+      "source_id": "8e1b5f7bde309dfb",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_term_exam_tables/%D8%AF%D9%88%D8%A7%D8%B9%D9%8A%20%D8%AA%D8%AE%D8%B1%D8%AC.pdf",
+      "filename": "دواعي تخرج.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 20,
+      "status": "visually_reviewed",
+      "sha256": "be93db0e5e19485287106ad432d35a62e17872a28d40742b74836a00b1d3ce4e",
+      "bytes": 393723,
+      "reviewed_facts": 20
+    },
+    {
+      "source_id": "9f68aceee6f57419",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_term_exam_tables/%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D9%82%D8%AF%D9%8A%D9%85%D8%A9.pdf",
+      "filename": "لائحة قديمة.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 4,
+      "status": "extracted",
+      "sha256": "9c7479ec2c3a8a664ab7fcf07a054740c90c487c625c4e323de8e8564a593465",
+      "bytes": 390673
+    },
+    {
+      "source_id": "7a2f6bd337c51902",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_term_exam_tables/Level-2-AI.pdf",
+      "filename": "Level-2-AI.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 5,
+      "status": "extracted",
+      "sha256": "afb040e022c984778aa06af119b2b187b810c5ce7f352bcf211e9aaef641a620",
+      "bytes": 362768
+    },
+    {
+      "source_id": "7668e0744a813f17",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_term_exam_tables/Level_1.pdf",
+      "filename": "Level_1.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 6,
+      "status": "extracted",
+      "sha256": "4b779f28b5d7be05f08a999540ffe8f4e7960e269f4962074980389acac9cd13",
+      "bytes": 374963
+    },
+    {
+      "source_id": "321897190af146a7",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_term_exam_tables/Level_1_AI.pdf",
+      "filename": "Level_1_AI.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 5,
+      "status": "extracted",
+      "sha256": "4956ce6931e14789b7f291a817d4077739607b41044796a1abc39c302a5580fc",
+      "bytes": 374574
+    },
+    {
+      "source_id": "aec6fa1358d61492",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_term_exam_tables/Level_2.pdf",
+      "filename": "Level_2.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 2,
+      "status": "extracted",
+      "sha256": "9990bc046b5be575eacc801c10553806605c089192ea653be819412e9bdc8489",
+      "bytes": 355409
+    },
+    {
+      "source_id": "75f7b6cb201829be",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_term_exam_tables/Level_3_CS.pdf",
+      "filename": "Level_3_CS.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 2,
+      "status": "extracted",
+      "sha256": "06814a9e3912db135f074e8be652d56ad8cc62f1fdfaf141930f08f5f82d55c9",
+      "bytes": 365938
+    },
+    {
+      "source_id": "50efeafc23b3e724",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_term_exam_tables/Level_3_IS.pdf",
+      "filename": "Level_3_IS.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 6,
+      "status": "visually_reviewed",
+      "sha256": "58374cdf3b7a119c89ce213c8b565e3f07326173542e4f3f908b2ab767c7e520",
+      "bytes": 368850,
+      "reviewed_facts": 6
+    },
+    {
+      "source_id": "5a0e7f5fb588bf39",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_term_exam_tables/Level_3_IT.pdf",
+      "filename": "Level_3_IT.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 3,
+      "status": "extracted",
+      "sha256": "e1f148ae9441414ca2404567e46ccac83c7945c3a331a75b384b2933baa134a6",
+      "bytes": 350257
+    },
+    {
+      "source_id": "c7edd262ad7792e8",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_term_exam_tables/Level_4_CS.pdf",
+      "filename": "Level_4_CS.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 3,
+      "status": "extracted",
+      "sha256": "492818381909e07e82e4e450baf79623ca3586e0de01ab4e397d45799e4c070a",
+      "bytes": 345267
+    },
+    {
+      "source_id": "0f5bce3115eefe37",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_term_exam_tables/Level_4_IS.pdf",
+      "filename": "Level_4_IS.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 1,
+      "status": "extracted",
+      "sha256": "9de7b01b5a2f5bc27b4bab602eb018c3c88dae38008c058e650931eb47cd078b",
+      "bytes": 359570
+    },
+    {
+      "source_id": "db19af93a924f36c",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_exams/2nd_term_exam_tables/Level_4_IT.pdf",
+      "filename": "Level_4_IT.pdf",
+      "category": "exams",
+      "term": "second",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 1,
+      "facts": 2,
+      "status": "extracted",
+      "sha256": "40f7baf503bab53ffbe567c733f455a250703b482be8808f4777708122086d10",
+      "bytes": 355600
+    },
+    {
+      "source_id": "c235dc7aaffc4cd0",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_tables/summer/%D8%A7%D9%84%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85.pdf",
+      "filename": "الجدول العام.pdf",
+      "category": "teaching",
+      "term": "summer",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 10,
+      "ocr_pages": 0,
+      "facts": 134,
+      "status": "extracted",
+      "sha256": "6b310880e150397cfd1351e1b791ad05bf46b752ffafd680471fd4ff990b7463",
+      "bytes": 421755
+    },
+    {
+      "source_id": "a927fbdba4b9bd4e",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_tables/summer/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%8A%20%D8%A7%D9%84%D8%A3%D9%88%D9%84.pdf",
+      "filename": "المستوي الأول.pdf",
+      "category": "teaching",
+      "term": "summer",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 21,
+      "status": "extracted",
+      "sha256": "78e3cf1678271d218d332c27fe65b05146f084b676641f38f728db97b24bd3eb",
+      "bytes": 559967
+    },
+    {
+      "source_id": "cf557145e4f63f42",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_tables/summer/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%8A%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB.pdf",
+      "filename": "المستوي الثالث.pdf",
+      "category": "teaching",
+      "term": "summer",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 20,
+      "status": "extracted",
+      "sha256": "c925d424eb7003631e53a2437163451dddfcd6c9496005652969ee5d502ac05e",
+      "bytes": 562228
+    },
+    {
+      "source_id": "f1cd7055c38992f9",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_tables/summer/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%8A%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.pdf",
+      "filename": "المستوي الثاني.pdf",
+      "category": "teaching",
+      "term": "summer",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 22,
+      "status": "extracted",
+      "sha256": "beb19b8150d51e8b3c61581b81521bce076ef07f514fa9dc5f48b2632bc711f1",
+      "bytes": 559778
+    },
+    {
+      "source_id": "a0a4afa2375a04fe",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_tables/summer/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%8A%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9.pdf",
+      "filename": "المستوي الرابع.pdf",
+      "category": "teaching",
+      "term": "summer",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 44,
+      "status": "extracted",
+      "sha256": "b48dc0a7479f50a65c7597897598426a359998eec722ed5791a32e0d10828693",
+      "bytes": 566070
+    },
+    {
+      "source_id": "587dfacdee9728e7",
+      "url": "https://ci.tanta.edu.eg/files/2025-2026/stu_tables/summer/%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2.pdf",
+      "filename": "جدول المميز.pdf",
+      "category": "teaching",
+      "term": "summer",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 10,
+      "status": "extracted",
+      "sha256": "89bef55f772a1fbe6696e12bd67c2de2cc9460c27ea5bcc0810dd8670006bd72",
+      "bytes": 245480
+    },
+    {
+      "source_id": "4f50b73ec399f74c",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_exam_tables/mid-term-1st/01%20%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%20-%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%8A%D8%A7%D8%AA.pdf",
+      "filename": "01 البرنامج العام - جميع المستويات.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 38,
+      "status": "extracted",
+      "sha256": "d20655e5fb4cb585965d3a104377b2b9f6ae923e7bca1e349194575753d759ff",
+      "bytes": 188176
+    },
+    {
+      "source_id": "a73446afd050ef67",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_exam_tables/mid-term-1st/02%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%A7%D9%94%D9%88%D9%84.pdf",
+      "filename": "02 المستوى الأول.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 3,
+      "status": "extracted",
+      "sha256": "2ac6f52d2e8ef3f5c0d6f225f435362dc00d2f537dac98d32214be22c5301166",
+      "bytes": 182959
+    },
+    {
+      "source_id": "8c891b45463cac1d",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_exam_tables/mid-term-1st/03%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.pdf",
+      "filename": "03 المستوى الثاني.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 3,
+      "status": "extracted",
+      "sha256": "c7882201fdc853d10bcec298dad656f51659cfee424885d85371e3f7e578423b",
+      "bytes": 182850
+    },
+    {
+      "source_id": "87252dfd368071d7",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_exam_tables/mid-term-1st/04%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20CS.pdf",
+      "filename": "04 المستوى الثالث CS.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 2,
+      "status": "extracted",
+      "sha256": "9b16380d861c61bcfd10b165eef906c30a1b6da36648046f33e0441900d196d2",
+      "bytes": 185466
+    },
+    {
+      "source_id": "211f10dc7c2f8f62",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_exam_tables/mid-term-1st/05%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20IS.pdf",
+      "filename": "05 المستوى الثالث IS.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 3,
+      "status": "extracted",
+      "sha256": "7cce4e09176120ba080b434fd6f611361706054cc68725e80ffe2d632662cd48",
+      "bytes": 184844
+    },
+    {
+      "source_id": "f929032dff7d2e0a",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_exam_tables/mid-term-1st/06%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20IT.pdf",
+      "filename": "06 المستوى الثالث IT.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 2,
+      "status": "extracted",
+      "sha256": "b7c84b4de13fd08a741939c6399193a6da9a167e353ab058f8c006fff7b351b9",
+      "bytes": 184809
+    },
+    {
+      "source_id": "d11b479c6bc00f86",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_exam_tables/mid-term-1st/08%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20IS.pdf",
+      "filename": "08 المستوى الرابع IS.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 1,
+      "status": "extracted",
+      "sha256": "e58d1cf0f3154d83c0d080ab264ffd0a34342f7613e8af1c9c8875879cb3218d",
+      "bytes": 184064
+    },
+    {
+      "source_id": "693ce4307bee0f6e",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_exam_tables/mid-term-1st/09%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20IT.pdf",
+      "filename": "09 المستوى الرابع IT.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 3,
+      "status": "extracted",
+      "sha256": "3833bf05a93289a2e8168dd106f1d97105bdd6c5f5c3d03779538e9452dc46cb",
+      "bytes": 183425
+    },
+    {
+      "source_id": "7aa5dbbefea12993",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_exam_tables/mid-term-1st/11%20%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%A7%D9%94%D9%88%D9%84.pdf",
+      "filename": "11 المميز المستوى الأول.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 3,
+      "status": "extracted",
+      "sha256": "ace8a14c673551e2a97faf3c40e600963d61904e94b32bb1e29709bed8ddd3f6",
+      "bytes": 183394
+    },
+    {
+      "source_id": "59d1ffffa3a6052c",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_exam_tables/mid-term-1st/12%20%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.pdf",
+      "filename": "12 المميز المستوى الثاني.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 3,
+      "status": "extracted",
+      "sha256": "74ce1d1303fc4e8917a91db328984506251343c7b8cc0f307bc76e829aa3c007",
+      "bytes": 183412
+    },
+    {
+      "source_id": "b221be04ca324069",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_exam_tables/mid-term-1st/13%20%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB.pdf",
+      "filename": "13 المميز المستوى الثالث.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 3,
+      "status": "extracted",
+      "sha256": "234db0f6b1ed2433b946cf2175119a188106c95b1fabf12611b4b97506b9e383",
+      "bytes": 183492
+    },
+    {
+      "source_id": "54bab98e7daa1d22",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_tables/1st-term/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%A3%D9%88%D9%84.pdf",
+      "filename": "البرنامج المميز المستوى الأول.pdf",
+      "category": "teaching",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 32,
+      "status": "extracted",
+      "sha256": "ea7c67ee62f058b767b9601f510054e56602ab5123ccf5073e5c5cbe60dc47cc",
+      "bytes": 73914
+    },
+    {
+      "source_id": "bc6b9825aaf7ec69",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_tables/1st-term/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB.pdf",
+      "filename": "البرنامج المميز المستوى الثالث.pdf",
+      "category": "teaching",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 32,
+      "status": "extracted",
+      "sha256": "4d74f22d8d1009d4f35db5cd1e5cdd3e02e7212c5201e0298fdbc64422bc0514",
+      "bytes": 70058
+    },
+    {
+      "source_id": "03fbe25462d2108e",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_tables/1st-term/%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.pdf",
+      "filename": "البرنامج المميز المستوى الثاني.pdf",
+      "category": "teaching",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 30,
+      "status": "extracted",
+      "sha256": "1c9b1b2b7775349be2a2bcd2cc165a9e2e28cb281cf3c7fde31f86a538037e7b",
+      "bytes": 71273
+    },
+    {
+      "source_id": "5db2a565c792b503",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_tables/1st-term/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%A3%D9%88%D9%84.pdf",
+      "filename": "المستوى الأول.pdf",
+      "category": "teaching",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 39,
+      "status": "extracted",
+      "sha256": "c9446d41d57ffbfc87e636470e720a620215d92edd25a9ac7232007d8898a6fc",
+      "bytes": 93818
+    },
+    {
+      "source_id": "73fe32dc788abe98",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_tables/1st-term/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20CS.pdf",
+      "filename": "المستوى الثالث CS.pdf",
+      "category": "teaching",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 37,
+      "status": "extracted",
+      "sha256": "beadf0dfdd7fc312e28bc63b829741deec717a8ebbc8da13e9909fa246b58b83",
+      "bytes": 102231
+    },
+    {
+      "source_id": "3068c23fe101f92c",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_tables/1st-term/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20IS.pdf",
+      "filename": "المستوى الثالث IS.pdf",
+      "category": "teaching",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 32,
+      "status": "extracted",
+      "sha256": "11622be4a1a7aec2675e7ae3c02039b4b5ccce87e0c15740d3cc2541c92226f2",
+      "bytes": 82788
+    },
+    {
+      "source_id": "4cd89d4ae9db5df1",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_tables/1st-term/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%20IT.pdf",
+      "filename": "المستوى الثالث IT.pdf",
+      "category": "teaching",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 29,
+      "status": "extracted",
+      "sha256": "347700b323b76b65b272011a0eacedc10752407907f4e3e87245c82e6508aad1",
+      "bytes": 83344
+    },
+    {
+      "source_id": "a1baea6f16c4062e",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_tables/1st-term/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.pdf",
+      "filename": "المستوى الثاني.pdf",
+      "category": "teaching",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 42,
+      "status": "extracted",
+      "sha256": "deb083e2e6cf951ca6631d59ece1820b1403eed666fed7bb857d55f950c31277",
+      "bytes": 98624
+    },
+    {
+      "source_id": "ef96918bff940a03",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_tables/1st-term/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20CS.pdf",
+      "filename": "المستوى الرابع CS.pdf",
+      "category": "teaching",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 25,
+      "status": "extracted",
+      "sha256": "2e7bccb1dfb10ef672c84a7190d83ed565eab5d3acaff929ae947b4c1f1f804e",
+      "bytes": 79385
+    },
+    {
+      "source_id": "d23086a196114c1c",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_tables/1st-term/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20IS.pdf",
+      "filename": "المستوى الرابع IS.pdf",
+      "category": "teaching",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 24,
+      "status": "extracted",
+      "sha256": "25ef234fe2a1d9c2bc90aada556ca42fc5d69c8aa1f283b645cd7f86ed10e810",
+      "bytes": 72014
+    },
+    {
+      "source_id": "9f0bc2bffcf43b90",
+      "url": "https://ci.tanta.edu.eg/files/2026-2027/stu_tables/1st-term/%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%20IT.pdf",
+      "filename": "المستوى الرابع IT.pdf",
+      "category": "teaching",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu_study_tables.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 21,
+      "status": "extracted",
+      "sha256": "8488685d7903f6846129eda7570dde3aee8dc114ecb4165fddbc4c371353cfbb",
+      "bytes": 75666
+    },
+    {
+      "source_id": "e42f19e5656c037c",
+      "url": "https://ci.tanta.edu.eg/files/exam-table-practical2026.pdf",
+      "filename": "exam-table-practical2026.pdf",
+      "category": "exams",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/stu-exam-tables.aspx"
+      ],
+      "pages": 17,
+      "ocr_pages": 0,
+      "facts": 119,
+      "status": "extracted",
+      "sha256": "9901e385ae561db0c1aed21d109fd39cc0018f36748080e4b969e3f034bdaef8",
+      "bytes": 1481172
+    },
+    {
+      "source_id": "01367b220b851ad3",
+      "url": "https://ci.tanta.edu.eg/files/tu-study1.pdf",
+      "filename": "tu-study1.pdf",
+      "category": "teaching",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/pdf-study1.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 8,
+      "status": "extracted",
+      "sha256": "448189b84895b37e5e96bee7b33874458a27be2de01baa79577aa18162c7aaa7",
+      "bytes": 178511
+    },
+    {
+      "source_id": "d97a89f959976246",
+      "url": "https://ci.tanta.edu.eg/files/tu-study2.pdf",
+      "filename": "tu-study2.pdf",
+      "category": "teaching",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/pdf-study2.aspx"
+      ],
+      "pages": 2,
+      "ocr_pages": 0,
+      "facts": 14,
+      "status": "extracted",
+      "sha256": "ffc11df9146a494ffdba8e1379c3672a8f8dc184a7c89baf1a0c7b607fe1e92a",
+      "bytes": 212174
+    },
+    {
+      "source_id": "cbb795ba91b4b119",
+      "url": "https://view.tanta.edu.eg/op/pdf/b81c8344-1731-4c11-bedd-162cce0b48ab%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%84%D9%84%D8%A7%D9%8A%D9%94%D8%AD%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9%202019%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%A7%D9%94%D9%88%D9%84%202026-2027.pdf",
+      "filename": "b81c8344-1731-4c11-bedd-162cce0b48abجدول اللائحة القديمة 2019 الفصل الأول 2026-2027.pdf",
+      "category": "teaching",
+      "term": "first",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/News_Details.aspx?id=106538"
+      ],
+      "pages": 4,
+      "ocr_pages": 0,
+      "facts": 2,
+      "status": "extracted",
+      "sha256": "c9c7834cf57e6b2ebf74d5d9a1fe8a3020b4495214baa92b85fb130565d65211",
+      "bytes": 161161
+    },
+    {
+      "source_id": "6a9a4fac0f6e89be",
+      "url": "https://view.tanta.edu.eg/op/pdf/e4c059b2-3968-4b59-a6f8-7704f24cb683%D8%AC%D8%AF%D9%88%D9%84%20%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D9%8A%D9%81%D9%89%202026.pdf",
+      "filename": "e4c059b2-3968-4b59-a6f8-7704f24cb683جدول امتحانات الصيفى 2026.pdf",
+      "category": "exams",
+      "term": "summer",
+      "discovery": "public_index",
+      "index_pages": [
+        "https://ci.tanta.edu.eg/News_Details.aspx?id=104296"
+      ],
+      "pages": 1,
+      "ocr_pages": 0,
+      "facts": 65,
+      "status": "extracted",
+      "sha256": "56d2f3d64a3ee08ec77061e2d6a397bf5ade235cbcacd7de6c315e03d549d1a2",
+      "bytes": 68949
+    }
+  ]
+}

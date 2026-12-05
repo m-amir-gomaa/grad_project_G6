@@ -16,7 +16,7 @@ from . import app_edit
 from .app_example import example
 from .app_inputs import (
     SWAP_MODE, ApplyChange, Export, Generate, PinChange, PreviewChange, Revision, SetupChange,
-    StudentChange, Upload, inspect_csv,
+    StudentChange, Upload, WorkspaceImport, inspect_csv,
 )
 from .app_jobs import JobRunner, own_database
 from .app_store import (
@@ -39,15 +39,17 @@ def save_students(db, rows):
     db.execute("UPDATE workspace SET revision = revision + 1 WHERE id = 1")
 
 
-def verify_setup(db, new, row):
+def verify_setup(db, new, row, *, imported=False):
     old = loads(row["setup"])
     previous = {course["id"] for course in old["courses"]}
     next_reference = row["next_course"]
     courses = set()
     for course in new["courses"]:
-        if course["id"] and course["id"] not in previous:
+        if course["id"] and course["id"] not in previous and not imported:
             raise AppError("Leave the reference blank when adding a course.", field="courses")
         if not course["id"]:
+            if imported:
+                raise AppError("Each imported course needs a stable CSV reference.", field="courses")
             while f"C{next_reference:03}" in previous:
                 next_reference += 1
             course["id"] = f"C{next_reference:03}"
@@ -55,6 +57,9 @@ def verify_setup(db, new, row):
         if course["id"] in courses:
             raise AppError("A course reference appears more than once.", field="courses")
         courses.add(course["id"])
+        sequence = course["id"].removeprefix("C")
+        if imported and sequence != course["id"] and len(sequence) <= 9 and sequence.isdigit():
+            next_reference = max(next_reference, int(sequence) + 1)
     if any(not set(student["courses"]) <= courses for student in students(db)):
         raise AppError("Remove student registrations for this course before deleting it.", field="courses")
     groups = {
@@ -146,6 +151,29 @@ def create_app(database=None, frontend=None):
             if update != old:
                 db.execute("UPDATE workspace SET setup = ?, next_course = ?, revision = revision + 1 WHERE id = 1",
                            (dumps(update), counter))
+            return state(db)
+
+    @app.post("/api/workspace/import", summary="Load setup and year CSVs into a new workspace")
+    def import_workspace(body: WorkspaceImport):
+        with store().transaction() as db:
+            row = workspace(db)
+            require_revision(body.revision, row["revision"])
+            if row["revision"] != 0:
+                raise AppError("Workspace import needs a fresh database. Existing data was preserved.", 409)
+            setup = body.setup.model_dump(mode="json")
+            _, counter = verify_setup(db, setup, row, imported=True)
+            known = {course["id"] for course in setup["courses"]}
+            registrations, imports = [], []
+            for year, source in sorted(body.registration_csv.items()):
+                rows, errors, digest = inspect_csv(source, known)
+                if errors:
+                    problem = errors[0]
+                    raise AppError(f"Year {year}, CSV row {problem['row']}: {problem['message']}", field="students")
+                registrations.extend((year, courses) for courses in rows)
+                imports.append((year, digest))
+            db.execute("UPDATE workspace SET setup = ?, next_course = ? WHERE id = 1", (dumps(setup), counter))
+            save_students(db, registrations)
+            db.executemany("INSERT INTO imports (year, digest) VALUES (?, ?)", imports)
             return state(db)
 
     @app.post("/api/students")

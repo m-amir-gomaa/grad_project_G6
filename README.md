@@ -26,6 +26,12 @@ Start in **Settings** to enter real scheduling inputs. For a walkthrough, load t
 
 The app stores its setup, student lists, schedules, and job history in `data/private/app.sqlite`. Use `--database /path/to/app.sqlite` and `--port 8765` to choose another local workspace. Shut down the server before copying the database and its matching `.artifacts` directory for backup.
 
+## CLI and public-timetable demo
+
+The JSON CLI drives the same local API as the browser. It can load a workspace, generate schedules, check and apply edits, and download validated files. [CLI commands and API guide](docs/CLI-API.md).
+
+The Tanta FCI demo includes an inventory of official timetable sources, extracted scheduling facts, and first-term, second-term and summer workspaces with public course and instructor details and synthetic student registrations. [Explore the demo files](examples/tanta-demo/README.md) · [Watch the walkthrough](examples/tanta-demo/demo.mp4).
+
 ## Checks and references
 
 ```sh

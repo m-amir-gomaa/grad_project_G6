@@ -1,0 +1,37 @@
+term,year,reference,course,instructor,source_id,page,instructor_basis,activity
+first,1,C001,رياضيات (1),أ.د. نانسي عباس الحفناوي,5db2a565c792b503,1,published,section
+first,1,C002,لغة إنجليزية (1),د. وليد سمير عطوة,5db2a565c792b503,1,published,none
+first,1,C003,رياضيات متقطعة,د. مصطفى محمد العشري,54bab98e7daa1d22,1,published,lab
+first,2,C004,هياكل البيانات,د. مصطفى محمد العشري,a1baea6f16c4062e,1,published,lab
+first,2,C005,برمجة شيئية,د. هناء عبد الهادي عيسى,a1baea6f16c4062e,1,published,section
+first,2,C006,مقدمة في هندسة البرمجيات,د. أروى عصام أبو الوفا,a1baea6f16c4062e,1,published,none
+first,3,C007,الذكاء الاصطناعي,د. أحمد محمد سليم,73fe32dc788abe98,1,published,lab
+first,3,C008,تفاعل الإنسان مع الحاسب,د. وليد عبد الخالق عليوة,73fe32dc788abe98,1,published,section
+first,3,C009,أمن الحاسب,د. مصطفى محمد العشري,73fe32dc788abe98,1,published,none
+first,4,C010,إنترنت الأشياء,د. أروى عصام أبو الوفا,ef96918bff940a03,1,published,lab
+first,4,C011,علوم البيانات,د. أحمد محمد سليم,ef96918bff940a03,1,published,section
+first,4,C012,حل المشاكل واتخاذ القرارات,د. مصطفى محمد العشري,ef96918bff940a03,1,published,none
+second,1,CS112,برمجة هيكلية,د. هناء عبد الهادي عيسى,b4944e756b43920c,1,modeled,lab
+second,1,BS103,رياضيات (2),أ.د. نانسي عباس الحفناوي,5e7815228d081eee,1,modeled,section
+second,1,BS104,إلكترونيات,أ.د. نانسي عباس الحفناوي,5e7815228d081eee,1,modeled,none
+second,2,CS221,تحليل وتصميم الخوارزميات,د. مصطفى محمد العشري,fb485b89c970c8f7,1,modeled,lab
+second,2,IS211,مقدمة في نظم قواعد البيانات,د. أمنية جمال الدين البربري,fb485b89c970c8f7,1,modeled,section
+second,2,IT221,تكنولوجيا شبكات الحاسب,د. ماريان وجدي لبيب,fb485b89c970c8f7,1,modeled,none
+second,3,CS314,تعلم الآلة,د. أحمد محمد سليم,3a8ccd93b721d4a0,1,modeled,lab
+second,3,CS316,نظم التشغيل المتقدم,د. أحمد محمد سليم,3a8ccd93b721d4a0,1,modeled,section
+second,3,SE317,هندسة البرمجيات المتقدمة,د. أروى عصام أبو الوفا,3a8ccd93b721d4a0,1,modeled,none
+second,4,CS423,المترجمات,د. مصطفى محمد العشري,d032516335e5ee71,1,modeled,lab
+second,4,CS455,تفاعل الإنسان مع الحاسب,د. وليد عبد الخالق عليوة,d032516335e5ee71,1,modeled,section
+second,4,CS472,الحوسبة السحابية,د. ماريان وجدي لبيب,d032516335e5ee71,1,modeled,none
+summer,1,C001,أساسيات تكنولوجيا المعلومات,د. عايدة أبو السعود نصر,a927fbdba4b9bd4e,1,published,lab
+summer,1,C002,إحصاء واحتمالات (1),د. هناء عبد الهادي عيسى,a927fbdba4b9bd4e,1,published,section
+summer,1,C003,إلكترونيات,أ.د. نانسي عباس الحفناوي,a927fbdba4b9bd4e,1,published,none
+summer,2,C004,مقدمة في نظم قواعد البيانات,د. أمنية جمال الدين البربري,f1cd7055c38992f9,1,published,lab
+summer,2,C005,تصميم منطقي,د. عايدة أبو السعود نصر,f1cd7055c38992f9,1,published,section
+summer,2,C006,بحوث العمليات,أ.د. نانسي عباس الحفناوي,f1cd7055c38992f9,1,published,none
+summer,3,C007,الذكاء الاصطناعي,د. أحمد محمد سليم,cf557145e4f63f42,1,published,lab
+summer,3,C008,تراسل البيانات,د. ماريان وجدي لبيب,cf557145e4f63f42,1,published,section
+summer,3,C009,هياكل البيانات المتقدمة,د. مصطفى محمد العشري,cf557145e4f63f42,1,published,none
+summer,4,C010,الأمن السيبراني,د. عايدة أبو السعود نصر,a0a4afa2375a04fe,1,published,lab
+summer,4,C011,إدارة ونمذجة البيانات الكبيرة,د. إبراهيم محمد جاد,a0a4afa2375a04fe,1,published,section
+summer,4,C012,تعلم الآلة,د. أحمد محمد سليم,a0a4afa2375a04fe,1,published,none
