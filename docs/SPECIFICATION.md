@@ -35,4 +35,4 @@ Generate all four years together. Output is validated schedules exportable to PD
 
 Inverted-index graph construction takes `O(sum(d_s²))` for fixed required activities per student; interval sorting is `O(n log n)`. Optimization is bounded by a configurable internal time limit. Distinguish feasible/optimal, infeasible, invalid, cancelled/failed execution, and unresolved search. A timeout is not proof of impossibility. [OR-Tools statuses](https://developers.google.com/optimization/cp/cp_solver).
 
-The earlier generation pilot predates this scope: joint automatic group membership, simplified records, and the export application still need implementation. The separate dated/whole-pattern editor, bounded broader rearrangement and synthetic interactive demonstrator are implemented and tested; they do not complete those pending application layers.
+The standalone app uses the joint generator in [generation.py](../timetabling/generation.py) and independently rebuilds requirements before accepting generated or edited results. The [research index](../research/README.md) describes the earlier pilot.

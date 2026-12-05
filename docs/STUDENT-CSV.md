@@ -1,6 +1,6 @@
 # Student CSV
 
-This is the proposed application template, not an assumption about an existing college file.
+Use the application template for each year’s upload.
 
 Select the year before uploading. Each row is one student and contains only registered courses:
 

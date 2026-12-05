@@ -61,7 +61,7 @@ The implemented search uses **OR-Tools CP-SAT** over finite whole-pattern choice
 
 `OPTIMAL` proves minimum disruption only within the supplied finite domains and pins. `FEASIBLE` is a valid proposal without that minimum proof. `INFEASIBLE` concerns those modeled choices, never every conceivable college timetable. A timeout without a solution remains `UNKNOWN`, not “impossible.” [Official solver statuses](https://developers.google.com/optimization/cp/cp_solver).
 
-The demo stores proposals on the server; Apply refers to an opaque proposal ID rather than accepting arbitrary client placements. The full application must persist results/history and compare-and-apply transactions atomically in SQLite. In-memory locking is not durable storage.
+The application persists proposals on the server. Apply refers to an opaque ID and checks the result revision, requested target, and full schedule in a SQLite transaction. Undo and redo are persisted with the result.
 
 ## Visual design
 
@@ -78,4 +78,4 @@ Preview original/proposed times and rooms, preserved durations and active-week s
 
 Implemented: [dated editor](../timetabling/editing.py), [weekly and broader editor](../timetabling/patterns.py), [direct tests](../tests/test_editing.py), [pattern tests](../tests/test_patterns.py), and [interactive demonstrator](../examples/editing-demo/README.md). Tests cover whole-pattern scope, academic parity, different repetition counts, DST, one-week closures, whole-pattern pins, multi-pattern chains, minimum disruption, fixed bookings, atomic undo, forged targets and stale proposals. Separate minute-occupancy checks exhaustively compare small swap and rearrangement cases; this is bounded regression evidence rather than proof of arbitrary future policies.
 
-The synthetic demo has eight recurring patterns and 21 dated occurrences across all four years. The FigCraft flow uses engine-produced prepared states; the browser runs real calculations. The generator/adapter must still expand manually entered component frequencies and resolve student groups before editing. The full student-entry/generation application, durable storage adapter, production PDF/image exports and faculty-scale performance measurements remain to be implemented.
+The original editing demo has eight recurring patterns and 21 dated occurrences. The main app adds joint generation, constrained group assignment, durable history, and timetable exports. Its synthetic fixture includes 16 students across all four years.

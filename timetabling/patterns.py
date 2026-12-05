@@ -296,15 +296,20 @@ class PatternEditor(Editor):
             self._input_revision += 1
             return self.state()
 
-    def inspect_patterns(self, selected, mode):
+    def inspect_patterns(self, selected, mode, limit=None):
         with self._mutex:
             self._plan.get(selected)
             if mode not in {'time_only', 'time_and_rooms'}:
                 raise ValueError('Unknown swap mode')
             state = self.state()
+            if limit is not None and (not integer(limit) or limit < 0):
+                raise ValueError('Invalid assessment limit')
             targets = []
             for other in self._plan.series:
                 if other.id == selected:
+                    continue
+                if limit is not None and len(targets) >= limit:
+                    targets.append({'occurrence': other.id, 'status': 'unchecked', 'reasons': ()})
                     continue
                 p = self.preview_intent(Intent('swap', selected, other.id, mode=mode), state.revision, state.input_revision)
                 targets.append({'occurrence': other.id,

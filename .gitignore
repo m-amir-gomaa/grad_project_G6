@@ -3,6 +3,8 @@ __pycache__/
 *.sqlite
 *.sqlite-shm
 *.sqlite-wal
+*.sqlite-journal
+*.sqlite.artifacts/
 data/public/pdf-cache/
 data/private/
 .pytest_cache/

@@ -1,20 +1,38 @@
 # College Timetabling — Graduation Project G6
 
-A standalone tool with three steps: **Students → Generate → Review, edit and download**.
+A local Arabic-language app for setting a college timetable. Enter students’ registered courses, generate a joint schedule for all four years, then review, edit and download it. The setup covers courses, fixed professors, halls and labs, working hours, teaching weeks and assessment windows for first, second and summer terms.
 
-The setter manually defines courses and their lecture/section/lab/exam components, durations, frequencies, assigned professors, rooms, capacities, and availability. Student records contain only registered courses, entered individually or imported by year from CSV.
+## Run locally
 
-Generate the selected term's schedules for **all four years together**, checking students, professors, halls, and labs across the entire college. Export schedules as PDF or images. Support first, second, and summer terms. Tanta FCI schedules are layout references; the tool has no official college connection or publishing workflow.
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and Node.js 22.12 or later. From the repository root, run:
 
-The first suggestion can be revised through checked moves/swaps of whole weekly patterns, preserving academic odd/even weeks. If blocked, request a broader arrangement and review every additional change before Apply. Pins and undo/redo cover the whole operation. A focused graph shows calculated partners and blocking reasons. [Editing contract](docs/EDITING.md) · [Run the interactive synthetic demo](examples/editing-demo/README.md).
+```sh
+uv sync --locked
+npm ci --prefix web
+npm run build --prefix web
+uv run --locked playwright install chromium
+uv run --locked python -m timetabling.app
+```
 
-- [Features](docs/FEATURES.md) and [confirmed scope](docs/SCOPE-REVISION.md)
-- [Minimal specification, data structures, and algorithms](docs/SPECIFICATION.md)
-- [Student CSV format](docs/STUDENT-CSV.md)
-- [UI specification](docs/UI.md) and [editable FigCraft design](design/README.md)
-- [Recommended technology](docs/TECH-STACK.md)
-- [Output layouts](docs/TIMETABLE-FORMAT.md) and [source research](docs/SOURCES.md)
+Open **http://127.0.0.1:8765**. On NixOS, enter `nix-shell` first and skip the Playwright browser installation. The shell supplies Chromium and the native libraries required by OR-Tools. The server uses a system `chromium` if available, otherwise it uses the Playwright-installed browser. Set `G6_CHROMIUM` to choose a particular Chromium executable.
 
-The repository contains specifications, native FigCraft designs, a tested constrained-editing engine, and an interactive synthetic editing demo. The full student-entry/generation application, durable storage adapter, and production export pipeline remain to be implemented. Earlier research and the scheduling pilot are development references.
+Start in **Settings** to enter real scheduling inputs. For a walkthrough, load the synthetic example on the empty Students page. It includes 16 registrations across four years, a student taking a course from another year, a shared professor and lab, and odd/even groups. Generate teaching and examination schedules separately. The year tabs filter the joint result.
 
-This checkpoint records the agreed feature, UI/UX, and algorithm specification for implementation. The documents in `docs/` define the current scope; see the [research index](research/README.md) for historical material and pilot boundaries. Design usability and the complete application's behavior still require validation during implementation.
+## Review and export
+
+- Select a class to check a move or time-only/time-and-room swap. The app checks every active date, the entered calendar, shared resources, and student attendance across years. If a direct edit is blocked, ask for a broader proposal and review its additional changes before applying it.
+- Pin whole patterns and undo or redo each applied operation. Editing inputs marks older schedules as out of date. Regenerate before downloading.
+- Export one year or all four as PDF, PNG, or JPEG. The selected layout uses the saved placements and their Arabic timetable labels. Multi-page image exports download as a ZIP. Teaching and exam schedules in separate saved scopes act as bookings for each other.
+
+The app stores its setup, student lists, schedules, and job history in `data/private/app.sqlite`. Use `--database /path/to/app.sqlite` and `--port 8765` to choose another local workspace. Shut down the server before copying the database and its matching `.artifacts` directory for backup.
+
+## Checks and references
+
+```sh
+uv run --locked python -m unittest discover -s tests -v
+npm run build --prefix web
+```
+
+The synthetic demonstration and regression fixtures exercise the local workflow. Solver runtime for a complete faculty dataset remains unmeasured. Generation uses one-minute precision and models up to 16 groups per component and three rooms per joint session. Broader edits search up to 20 choices per pattern, including its current placement, plus the explicitly requested target.
+
+[Features](docs/FEATURES.md) · [Student CSV](docs/STUDENT-CSV.md) · [Scheduling specification](docs/SPECIFICATION.md) · [Editing contract](docs/EDITING.md) · [Timetable layouts](docs/TIMETABLE-FORMAT.md) · [Technology](docs/TECH-STACK.md) · [FigCraft design](design/README.md) · [Source research and pilot](research/README.md)

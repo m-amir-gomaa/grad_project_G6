@@ -1,19 +1,19 @@
-# Recommended technology
+# Application technology
 
 The confirmed product is one isolated tool. The earlier multi-user deployment proposal is superseded.
 
-| Part | Recommendation |
+| Part | Implementation |
 |---|---|
 | Interface | React, TypeScript, Vite; CSS tokens/logical properties and native controls. Three screens plus setup. |
-| Local API | Python 3.13 and FastAPI with typed request validation. Serve the built UI from the same local application. |
+| Local API | Python 3.11–3.14 and FastAPI with typed request validation. Serve the built UI from the same local application. |
 | Saved data | SQLite through Python's `sqlite3`, foreign keys and explicit schema migrations. One college setup, registrations, and saved results. |
 | Scheduling | OR-Tools CP-SAT; reuse the pilot's pinned version initially, then validate any upgrade. |
 | Editing | Immutable Python snapshots, explicit recurring-series/academic-week maps, `zoneinfo` local-time expansion, independent resource/participant audits, revision checks and atomic history. Direct checks need no optimization; broader proposals use CP-SAT with fixed requested targets/pins and minimum additional changes. |
 | Long work | One supervised Python child process for generation/export, with a persisted job ID and status. The UI polls; cancellation stops the owned job. |
 | Export | Escaped local HTML/CSS templates rendered by Playwright/Chromium to PDF, PNG, or JPEG. Bundle fonts; do not load remote template resources. |
-| Development checks | uv and a frontend lockfile; pytest for model/import/export rules and Playwright for the actual three-screen flow. |
+| Development checks | uv and a frontend lockfile; unittest for scheduling and API regressions, with Playwright for browser verification. |
 
-This is a proposed local deployment: one operator opens a browser connected to the local process. Bind it to loopback, serve the UI/API on one origin, and reject unexpected hosts/origins for mutation requests. A shared/network deployment would require a separate decision about access control. Accounts, multi-tenancy, PostgreSQL, Redis, and Celery are unnecessary for this initial scope.
+One operator opens the browser interface served by the local process. The server binds to loopback, serves the UI and API on one origin, and rejects unexpected hosts or mutation origins.
 
 FastAPI documents SQLite as a local database option. [Official database tutorial](https://fastapi.tiangolo.com/tutorial/sql-databases/). Python exposes owned child-process management without adding a queue service. [Python subprocess](https://docs.python.org/3.13/library/subprocess.html). Playwright provides PDF and image rendering. [PDF API](https://playwright.dev/python/docs/api/class-page#page-pdf), [screenshots](https://playwright.dev/python/docs/screenshots).
 
