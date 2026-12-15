@@ -1,7 +1,9 @@
 """Load and smoke-check the native OR-Tools CP-SAT runtime."""
 from __future__ import annotations
 
+import os
 import re
+from pathlib import Path
 
 
 def _load_error(exc: BaseException) -> RuntimeError:
@@ -13,10 +15,21 @@ def _load_error(exc: BaseException) -> RuntimeError:
         detail = missing_library.group(1)
     else:
         detail = f"{type(exc).__name__}: {message[:220]}" if message else type(exc).__name__
+    if os.name == "nt":
+        guidance = (
+            "On Windows, use 64-bit Python 3.11–3.14 and rebuild this project's "
+            "environment with `uv sync --locked`."
+        )
+    elif Path("/etc/NIXOS").is_file():
+        guidance = (
+            "On NixOS, run the app and its workers inside this repository's nix-shell "
+            "so the required native libraries are available."
+        )
+    else:
+        guidance = "Check that this environment has the native runtime libraries required by OR-Tools."
     return RuntimeError(
         "The OR-Tools CP-SAT solver could not load: " + detail +
-        ". On NixOS, run the app and its workers inside this repository's nix-shell "
-        "so the required native libraries are available."
+        ". " + guidance
     )
 
 

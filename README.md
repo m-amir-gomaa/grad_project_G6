@@ -22,6 +22,21 @@ nix-shell --run 'uv run --locked python -m timetabling.app'
 
 The Nix shell supplies Chromium and the native libraries required by OR-Tools, so skip the Playwright browser installation there. Elsewhere, the server uses a system `chromium` if available, otherwise it uses the Playwright-installed browser. Set `G6_CHROMIUM` to choose a particular Chromium executable.
 
+### Windows
+
+The locked dependencies provide Windows x64 wheels for OR-Tools and Playwright, and the app is expected to run on Windows 11 x64. Native Windows execution has not yet been verified. Use 64-bit [Python 3.13](https://www.python.org/downloads/windows/), [Node.js 22.12 or later](https://nodejs.org/en/download), and [uv](https://docs.astral.sh/uv/getting-started/installation/). In PowerShell, from the repository root:
+
+```powershell
+uv sync --locked --python 3.13
+npm ci --prefix web
+npm run build --prefix web
+uv run --locked playwright install chromium
+uv run --locked python -c "from timetabling.solver_runtime import check_cp_sat_runtime; check_cp_sat_runtime(); print('OR-Tools is ready.')"
+uv run --locked python -m timetabling.app
+```
+
+Open **http://127.0.0.1:8765**. The smoke check verifies that the installed OR-Tools library can actually solve a small model before you enter college data. Stop the app with Ctrl+C. After setup, a demo can be started with `uv run --locked python -m scripts.run_demo --workspace first`.
+
 Start in **Settings** to enter real scheduling inputs. For a walkthrough, load the synthetic example on the empty Students page. It includes 16 registrations across four years, a student taking a course from another year, a shared professor and lab, and odd/even groups. Generate teaching and examination schedules separately. The year tabs filter the joint result.
 
 ## Review and export
@@ -47,6 +62,8 @@ The launcher checks that CP-SAT can solve a small model before starting, loads t
 
 The separate [interactive editing demo](examples/editing-demo/README.md) focuses on checked timetable changes and broader repairs.
 
+For a plain-language explanation of each screen and feature, see the [Faculty User Guide](docs/FACULTY-GUIDE.md).
+
 ## Checks and references
 
 ```sh
@@ -56,4 +73,4 @@ npm run build --prefix web
 
 The synthetic demonstration and regression fixtures exercise the local workflow. Solver runtime for a complete faculty dataset remains unmeasured. Generation uses one-minute precision and models up to 16 groups per component and three rooms per joint session. Broader edits search up to 20 choices per pattern, including its current placement, plus the explicitly requested target.
 
-[Features](docs/FEATURES.md) · [Student CSV](docs/STUDENT-CSV.md) · [Scheduling specification](docs/SPECIFICATION.md) · [Editing contract](docs/EDITING.md) · [Timetable layouts](docs/TIMETABLE-FORMAT.md) · [Technology](docs/TECH-STACK.md) · [FigCraft design](design/README.md) · [Source research and pilot](research/README.md)
+[Faculty User Guide](docs/FACULTY-GUIDE.md) · [Features](docs/FEATURES.md) · [Student CSV](docs/STUDENT-CSV.md) · [Scheduling specification](docs/SPECIFICATION.md) · [Editing contract](docs/EDITING.md) · [Timetable layouts](docs/TIMETABLE-FORMAT.md) · [Technology](docs/TECH-STACK.md) · [FigCraft design](design/README.md) · [Source research and pilot](research/README.md)
