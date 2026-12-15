@@ -1,6 +1,6 @@
 # CLI and local API
 
-Start the application server with a database for this session. Omit `--database` to use the normal workspace. The same server handles CLI and browser actions.
+Start the application server with a database for this session. Omit `--database` to use the normal workspace. The same server handles CLI and browser actions. On NixOS, run the app inside `nix-shell` to make the native OR-Tools libraries available.
 
 ```sh
 uv run --locked python -m timetabling.app --database data/private/tanta-first.sqlite

@@ -14,7 +14,13 @@ uv run --locked playwright install chromium
 uv run --locked python -m timetabling.app
 ```
 
-Open **http://127.0.0.1:8765**. On NixOS, enter `nix-shell` first and skip the Playwright browser installation. The shell supplies Chromium and the native libraries required by OR-Tools. The server uses a system `chromium` if available, otherwise it uses the Playwright-installed browser. Set `G6_CHROMIUM` to choose a particular Chromium executable.
+Open **http://127.0.0.1:8765**. On NixOS, run the app from this repository's shell so OR-Tools can find its native C++ libraries:
+
+```sh
+nix-shell --run 'uv run --locked python -m timetabling.app'
+```
+
+The Nix shell supplies Chromium and the native libraries required by OR-Tools, so skip the Playwright browser installation there. Elsewhere, the server uses a system `chromium` if available, otherwise it uses the Playwright-installed browser. Set `G6_CHROMIUM` to choose a particular Chromium executable.
 
 Start in **Settings** to enter real scheduling inputs. For a walkthrough, load the synthetic example on the empty Students page. It includes 16 registrations across four years, a student taking a course from another year, a shared professor and lab, and odd/even groups. Generate teaching and examination schedules separately. The year tabs filter the joint result.
 
@@ -30,7 +36,16 @@ The app stores its setup, student lists, schedules, and job history in `data/pri
 
 The JSON CLI drives the same local API as the browser. It can load a workspace, generate schedules, check and apply edits, and download validated files. [CLI commands and API guide](docs/CLI-API.md).
 
-The Tanta FCI demo includes an inventory of official timetable sources, extracted scheduling facts, and first-term, second-term and summer workspaces with public course and instructor details and synthetic student registrations. [Explore the demo files](examples/tanta-demo/README.md) · [Watch the walkthrough](examples/tanta-demo/demo.mp4).
+Start a preloaded, temporary demo app with one command. The default synthetic example is useful for a quick walkthrough; choose a Tanta term to use the reviewed public course and instructor details with synthetic registrations:
+
+```sh
+nix-shell --run 'uv run --locked python -m scripts.run_demo --workspace synthetic'
+nix-shell --run 'uv run --locked python -m scripts.run_demo --workspace first'
+```
+
+The launcher checks that CP-SAT can solve a small model before starting, loads the selected data into an isolated temporary database, and prints the local URL. Stop it with Ctrl+C; the temporary database is removed. Use `--workspace second` or `--workspace summer` for those periods. [Tanta source inventory and datasets](examples/tanta-demo/README.md) · [Watch the walkthrough](examples/tanta-demo/demo.mp4).
+
+The separate [interactive editing demo](examples/editing-demo/README.md) focuses on checked timetable changes and broader repairs.
 
 ## Checks and references
 

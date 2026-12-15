@@ -345,10 +345,14 @@ class PatternEditor(Editor):
 
 
 def _search(plan: Plan, state, intent, seconds) -> Proposal:
-    from ortools.sat.python import cp_model
     deadline = clock.monotonic() + seconds
     current = dict(state.placements)
     common = dict(revision=state.revision,input_revision=state.input_revision,intent=intent)
+    from .solver_runtime import load_cp_model
+    try:
+        cp_model = load_cp_model()
+    except RuntimeError as exc:
+        return Proposal('MODEL_INVALID', **common, detail=str(exc))
     try:
         forced = intent_targets(plan, current, intent)
     except PatternTargetError as exc:

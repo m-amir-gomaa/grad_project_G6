@@ -10,7 +10,9 @@ import heapq
 from itertools import combinations
 import math
 
-from ortools.sat.python import cp_model
+from .solver_runtime import load_cp_model
+
+cp_model = load_cp_model()
 
 
 @dataclass(frozen=True)

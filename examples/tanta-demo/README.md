@@ -2,6 +2,16 @@
 
 [Watch the complete captioned walkthrough](demo.mp4). It shows CLI loading, student and CSV review, Arabic settings, joint teaching generation, checked timetable editing, PDF download and the dated exam schedule.
 
+## Start the live demo
+
+From the repository root, start a clean app with the first-term data already loaded:
+
+```sh
+nix-shell --run 'uv run --locked python -m scripts.run_demo --workspace first'
+```
+
+Open the URL printed by the command. Use `--workspace second` or `--workspace summer` to load the other published periods. Each run uses a temporary database, so the examples start clean and are removed when the server stops. On systems without NixOS, run the same `uv run --locked python -m scripts.run_demo ...` command directly.
+
 ## Use a demo workspace
 
 | Workspace | Publication period | Inputs |
@@ -30,7 +40,7 @@ python3 scripts/scrape_tanta_schedules.py
 python3 scripts/build_tanta_demo.py
 ```
 
-The video uses the built frontend, Chromium, the Playwright recording helper, Poppler and an FFmpeg build with libass and libx264. Run the recorder from the repository root.
+The video uses the built frontend, Chromium, the Playwright recording helper, Poppler and an FFmpeg build with libass and libx264. Run the recorder from the repository root:
 
 ```sh
 npm run build --prefix web
@@ -38,4 +48,12 @@ uv run --locked playwright install ffmpeg
 uv run --locked python -m scripts.record_tanta_demo
 ```
 
-On NixOS, if the environment sets `PLAYWRIGHT_BROWSERS_PATH` to the Nix store, set it to a writable directory for the last two commands. The recorder opens its own temporary loopback server and database.
+On NixOS, the default `PLAYWRIGHT_BROWSERS_PATH` may point into the read-only Nix store. Use a writable cache for the FFmpeg install and recording command:
+
+```sh
+nix-shell --run 'npm run build --prefix web'
+nix-shell --run 'PLAYWRIGHT_BROWSERS_PATH=/tmp/g6-playwright-browsers uv run --locked playwright install ffmpeg'
+nix-shell --run 'PLAYWRIGHT_BROWSERS_PATH=/tmp/g6-playwright-browsers uv run --locked python -m scripts.record_tanta_demo'
+```
+
+The recorder opens its own temporary loopback server and database. The temporary Playwright cache path can be removed after recording.

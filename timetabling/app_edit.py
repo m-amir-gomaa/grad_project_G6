@@ -118,7 +118,8 @@ def preview(row, bookings, payload, broader):
                 "affected_dates": 0}
     if not valid:
         response["reasons"] = describe(preview.violations, record) if preview else [
-            SEARCH_MESSAGES.get(status, "تعذر حساب ترتيب لهذا الموعد.")
+            (result.detail if broader and result.detail else None)
+            or SEARCH_MESSAGES.get(status, "تعذر حساب ترتيب لهذا الموعد.")
         ]
         return response, None
     changed = set(preview.changed)

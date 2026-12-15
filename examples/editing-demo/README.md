@@ -3,7 +3,7 @@
 From the repository root:
 
 ```sh
-nix-shell --run '.venv/bin/python -m timetabling.editing_demo --port 8765'
+nix-shell --run 'uv run --locked python -m timetabling.editing_demo --port 8765'
 ```
 
 Open **http://127.0.0.1:8765**. This is a temporary synthetic editing example, not the finished college application. The local HTTP server uses Python's standard library and serves only loopback requests. Broader searches use the project's OR-Tools dependency. Stop it with Ctrl+C. Outside NixOS, run the same module using a Python environment with the locked dependencies installed.
@@ -20,10 +20,10 @@ The core also supports explicit dated assessments, without inventing recurrence.
 - [Engine-calculated snapshot](verified-snapshot.json)
 - [Browser verification](browser-verification.json)
 
-Run algorithm checks with:
+Run the repository checks with:
 
 ```sh
-nix-shell --run '.venv/bin/python -m unittest discover -s tests -v'
+nix-shell --run 'uv run --locked python -m unittest discover -s tests -v'
 ```
 
 The browser harness uses installed Playwright and Chromium without downloading packages. On this workspace:

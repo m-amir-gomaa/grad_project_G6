@@ -8,6 +8,7 @@ from time import monotonic
 from .generation_domains import bookings_by_resource, choices_for
 from .generation_inputs import GenerationError, MAX_JOINT_ROOMS
 from .patterns import Slot
+from .solver_runtime import load_cp_model
 
 
 @dataclass(frozen=True)
@@ -19,9 +20,9 @@ class Solution:
 
 def solve(inputs, deadline):
     try:
-        from ortools.sat.python import cp_model
-    except ImportError as exc:
-        raise GenerationError('failed', None, 'The OR-Tools solver could not load') from exc
+        cp_model = load_cp_model()
+    except RuntimeError as exc:
+        raise GenerationError('failed', None, str(exc)) from exc
 
     def checkpoint():
         if monotonic() >= deadline:
