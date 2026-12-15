@@ -64,6 +64,8 @@ The separate [interactive editing demo](examples/editing-demo/README.md) focuses
 
 For a plain-language explanation of each screen and feature, see the [Faculty User Guide](docs/FACULTY-GUIDE.md).
 
+For a timed live presentation, use the [Demo Runbook](docs/DEMO-GUIDE.md). For a beginner-friendly map of the source code and a truthful six-person study plan, see [Code Structure](docs/CODE-STRUCTURE.md) and [Team Study Plan](docs/TEAM-STUDY-PLAN.md).
+
 ## Checks and references
 
 ```sh
@@ -73,4 +75,4 @@ npm run build --prefix web
 
 The synthetic demonstration and regression fixtures exercise the local workflow. Solver runtime for a complete faculty dataset remains unmeasured. Generation uses one-minute precision and models up to 16 groups per component and three rooms per joint session. Broader edits search up to 20 choices per pattern, including its current placement, plus the explicitly requested target.
 
-[Faculty User Guide](docs/FACULTY-GUIDE.md) · [Features](docs/FEATURES.md) · [Student CSV](docs/STUDENT-CSV.md) · [Scheduling specification](docs/SPECIFICATION.md) · [Editing contract](docs/EDITING.md) · [Timetable layouts](docs/TIMETABLE-FORMAT.md) · [Technology](docs/TECH-STACK.md) · [FigCraft design](design/README.md) · [Source research and pilot](research/README.md)
+[Faculty User Guide](docs/FACULTY-GUIDE.md) · [Demo Runbook](docs/DEMO-GUIDE.md) · [Code Structure](docs/CODE-STRUCTURE.md) · [Team Study Plan](docs/TEAM-STUDY-PLAN.md) · [Features](docs/FEATURES.md) · [Student CSV](docs/STUDENT-CSV.md) · [Scheduling specification](docs/SPECIFICATION.md) · [Editing contract](docs/EDITING.md) · [Timetable layouts](docs/TIMETABLE-FORMAT.md) · [Technology](docs/TECH-STACK.md) · [FigCraft design](design/README.md) · [Source research and pilot](research/README.md)

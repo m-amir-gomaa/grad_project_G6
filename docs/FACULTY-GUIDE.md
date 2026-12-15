@@ -12,7 +12,7 @@ The app runs on one computer and saves data locally. It has no student accounts,
 
 See the [Windows setup](../README.md#windows) in the main README. Once the server is running, open **http://127.0.0.1:8765** in a browser on the same computer.
 
-To try the app with demonstration data first, run one of these from the project folder:
+To try the app with demonstration data first, run one of these from the project folder. For presenter timing and recovery steps, see the [Demo Runbook](DEMO-GUIDE.md).
 
 ```powershell
 uv run --locked python -m scripts.run_demo --workspace synthetic
