@@ -37,6 +37,8 @@ uv run --locked python -m timetabling.app
 
 Open **http://127.0.0.1:8765**. The smoke check verifies that the installed OR-Tools library can actually solve a small model before you enter college data. Stop the app with Ctrl+C. After setup, a demo can be started with `uv run --locked python -m scripts.run_demo --workspace first`.
 
+For an agent-run check on each teammate's native Windows machine, see the [Windows Agent Runbook](docs/WINDOWS-AGENT-RUNBOOK.md). It distinguishes dependency setup, solver smoke check, live generation, browser access and PDF export.
+
 Start in **Settings** to enter real scheduling inputs. For a walkthrough, load the synthetic example on the empty Students page. It includes 16 registrations across four years, a student taking a course from another year, a shared professor and lab, and odd/even groups. Generate teaching and examination schedules separately. The year tabs filter the joint result.
 
 ## Review and export
@@ -75,4 +77,4 @@ npm run build --prefix web
 
 The synthetic demonstration and regression fixtures exercise the local workflow. Solver runtime for a complete faculty dataset remains unmeasured. Generation uses one-minute precision and models up to 16 groups per component and three rooms per joint session. Broader edits search up to 20 choices per pattern, including its current placement, plus the explicitly requested target.
 
-[Faculty User Guide](docs/FACULTY-GUIDE.md) · [Demo Runbook](docs/DEMO-GUIDE.md) · [Code Structure](docs/CODE-STRUCTURE.md) · [Team Study Plan](docs/TEAM-STUDY-PLAN.md) · [Features](docs/FEATURES.md) · [Student CSV](docs/STUDENT-CSV.md) · [Scheduling specification](docs/SPECIFICATION.md) · [Editing contract](docs/EDITING.md) · [Timetable layouts](docs/TIMETABLE-FORMAT.md) · [Technology](docs/TECH-STACK.md) · [FigCraft design](design/README.md) · [Source research and pilot](research/README.md)
+[Faculty User Guide](docs/FACULTY-GUIDE.md) · [Demo Runbook](docs/DEMO-GUIDE.md) · [Windows Agent Runbook](docs/WINDOWS-AGENT-RUNBOOK.md) · [Code Structure](docs/CODE-STRUCTURE.md) · [Team Study Plan](docs/TEAM-STUDY-PLAN.md) · [Features](docs/FEATURES.md) · [Student CSV](docs/STUDENT-CSV.md) · [Scheduling specification](docs/SPECIFICATION.md) · [Editing contract](docs/EDITING.md) · [Timetable layouts](docs/TIMETABLE-FORMAT.md) · [Technology](docs/TECH-STACK.md) · [FigCraft design](design/README.md) · [Source research and pilot](research/README.md)

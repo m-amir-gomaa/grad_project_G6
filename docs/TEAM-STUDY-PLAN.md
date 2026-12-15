@@ -109,7 +109,7 @@ For an optional comparison, Person-2 can read `timetabling/solver.py` and `timet
 - [Python `subprocess`](https://docs.python.org/3/library/subprocess.html) — process ownership, return codes and cancellation.
 - [Playwright for Python](https://playwright.dev/python/docs/intro) — browser installation and Python automation basics.
 
-**Study deliverable:** Prepare a clean-machine demo checklist and run record. If a Windows 11 x64 machine is available, verify the documented install, OR-Tools smoke check and synthetic demo there, recording exact versions and results. If not, document the unverified step and improve the reproducibility of the setup instructions.
+**Study deliverable:** Prepare a clean-machine demo checklist and run record using the [Windows Agent Runbook](WINDOWS-AGENT-RUNBOOK.md). If a Windows 11 x64 machine is available, verify the documented install, OR-Tools smoke check, both generation modes and PDF export there, recording exact versions and results. If not, document the unverified step and improve the reproducibility of the setup instructions.
 
 `timetabling/demo.py` belongs to the separate research foundation, not the full-app demo launcher.
 

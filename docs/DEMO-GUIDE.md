@@ -34,6 +34,8 @@ Use `--workspace first`, `second` or `summer` to load one of the Tanta examples.
 
 **Windows status:** this setup is documented and the locked project dependencies include Windows x64 packages, but native Windows execution has not yet been verified. Record the Windows version, Python version, smoke-check result and demo outcome before presenting Windows support as confirmed.
 
+For a teammate-by-teammate native Windows acceptance run, follow the [Windows Agent Runbook](WINDOWS-AGENT-RUNBOOK.md). It includes generation and PDF-export checks and a report template.
+
 ### NixOS
 
 ```sh
